@@ -1,0 +1,2 @@
+Gowun Dodum (고운돋움) — SIL Open Font License 1.1, https://fonts.google.com/specimen/Gowun+Dodum
+GowunDodum-Subset.woff2 는 원본(Regular)에서 한글 완성형 2350자와 영문·숫자·기호만 남긴 부분 글꼴입니다.

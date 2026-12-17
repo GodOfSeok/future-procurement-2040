@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2050 수송선 · 실제 게임 모델 확인</title>
+<style>
+body{margin:0;background:#091922;color:#e7f0ee;font:16px system-ui}canvas{display:block}header{position:absolute;top:26px;left:24px;right:24px;pointer-events:none}h1{font-size:clamp(19px,3vw,28px);margin:10px 0}p{color:#9ebac2;font-size:14px}small{color:#56dbea;letter-spacing:2px;font-size:11px}footer{position:absolute;bottom:24px;left:24px;right:24px;color:#a5bdc6;font-size:13px}a{color:#66e5ee}.status{color:#e5b57e}button{color:#e7f0ee;background:#12313b;border:1px solid #4cbecb;border-radius:8px;padding:10px 16px;cursor:pointer;margin:6px 8px 6px 0}
+</style>
+<style>
+header{background:rgba(5,21,30,.88);border:1px solid #284b58;border-radius:12px;width:fit-content;max-width:calc(100% - 84px);padding:12px 18px}header p{color:#bed0d6}footer{width:fit-content;background:rgba(5,21,30,.88);border:1px solid #284b58;border-radius:12px;padding:10px 16px;max-width:calc(100% - 80px)}footer p{color:#bed0d6;margin:6px 0}footer a{display:inline-block;margin-top:6px}
+</style>
+<body data-vehicle="airship">
+<header><small>2050 · AUTONOMOUS LOGISTICS</small><h1>자율 화물 수송선</h1><p>Blender 제작 · 게임에 들어가는 실제 3D 모델</p><p class="status" id="status">모델을 불러오는 중…</p></header>
+<footer><div><button id="ramp-toggle">하역판 닫기</button><button id="rotate-toggle">자동 회전 켜기</button></div><p>마우스로 회전 · 휠로 확대</p><a href="./?preview=warehouse&amp;view=dock">창고 입출고 장면에서 확인하기</a></footer>
+<script type="module" src="/src/drone-review.js"></script>
+</body>
+</html>

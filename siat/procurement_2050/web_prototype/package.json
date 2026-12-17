@@ -1,0 +1,21 @@
+{
+  "name": "procurement-2050-web-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:offline": "node scripts/build-offline.mjs",
+    "test:performance": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "galmuri": "2.40.3",
+    "three": "0.186.1",
+    "three-mesh-bvh": "0.9.15"
+  },
+  "devDependencies": {
+    "vite": "8.3.4"
+  }
+}

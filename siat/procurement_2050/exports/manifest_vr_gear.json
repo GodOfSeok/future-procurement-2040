@@ -1,0 +1,83 @@
+{
+  "file": "vr_gear.glb",
+  "bytes": 384648,
+  "objects": [
+    {
+      "name": "VR_GEAR_ROOT",
+      "type": "EMPTY",
+      "parent": null,
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "props": {
+        "type": "vr_gear",
+        "note": "cradle on the teleop pod pedestal: headset + haptic gloves (no joystick)",
+        "pedestal_top_m": 1.05
+      }
+    },
+    {
+      "name": "VR_GEAR_CRADLE",
+      "type": "MESH",
+      "parent": "VR_GEAR_ROOT",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "props": {
+        "type": "vr_cradle"
+      }
+    },
+    {
+      "name": "VR_GLOVE_L",
+      "type": "MESH",
+      "parent": "VR_GEAR_ROOT",
+      "location_blender": [
+        -0.19,
+        -0.02,
+        0.05
+      ],
+      "props": {
+        "type": "vr_glove",
+        "hand": "L",
+        "origin": "palm centre",
+        "fingers": "+Y blender / -Z glTF"
+      }
+    },
+    {
+      "name": "VR_GLOVE_R",
+      "type": "MESH",
+      "parent": "VR_GEAR_ROOT",
+      "location_blender": [
+        0.19,
+        -0.02,
+        0.05
+      ],
+      "props": {
+        "type": "vr_glove",
+        "hand": "R",
+        "origin": "palm centre",
+        "fingers": "+Y blender / -Z glTF"
+      }
+    },
+    {
+      "name": "VR_HEADSET",
+      "type": "MESH",
+      "parent": "VR_GEAR_ROOT",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.135
+      ],
+      "props": {
+        "type": "vr_headset",
+        "origin": "eye centre",
+        "front": "+Y blender / -Z glTF",
+        "worn_offset_m": 0.0
+      }
+    }
+  ],
+  "triangles": 8900
+}

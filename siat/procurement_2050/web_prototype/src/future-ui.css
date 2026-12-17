@@ -1,0 +1,242 @@
+/* 미래형 UI 전용 덮어쓰기. 기존 테마와 캐릭터 그림은 수정하지 않는다. */
+body.future-ui {
+  --font: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+  --pxfont: var(--font);
+  --ink: #edf7ff; --muted: #b2c8d9; --cyan: #54e4f5; --green: #79e6b5;
+  --amber: #ffca79; --red: #ff969b; --line: #6dcfe438;
+  --glass: rgba(10, 27, 47, .95);
+  --p-ink: var(--ink); --p-sub: var(--muted); --p-teal: var(--cyan);
+  --p-orange: var(--amber); --p-green: var(--green);
+  --ui-card: #102a40; --ui-shadow: 0 18px 60px #0005, inset 0 1px #d6f7ff12;
+  font-family: var(--font); color: var(--ink); color-scheme: dark;
+}
+.future-ui :is(.px-surface, .start-card, #nav, #quest-tracker, #talk, #help, #about .ab-card, .panel-card,
+ #prompt, #quest-toast, #zone, #help-btn, #about-btn, #quest, #quest-clear, #count, #teleop,
+ .intro-card, #sit-hint, #repair-ui, .cafe-order-card, .cafe-order-hint, .cafe-order-status, .cafe-coffee-mood) {
+  --ink: #edf7ff; --muted: #b2c8d9; --cyan: #54e4f5; --green: #79e6b5; --amber: #ffca79;
+  --line: #6dcfe438; --glass: rgba(10,27,47,.95);
+  color: var(--ink); background: linear-gradient(145deg, #142f47f5, #09192bf5);
+  border: 1px solid var(--line); border-image: none; border-radius: 16px;
+  box-shadow: var(--ui-shadow); filter: none; clip-path: none;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.future-ui :is(button, input, select) { font-family: var(--font); }
+.future-ui :is(button, input, a):focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
+.future-ui button { transition: border-color .16s, background .16s, box-shadow .16s; }
+.future-ui :is(.panel-card, #about .ab-card) { padding: 28px 32px; }
+.future-ui #panel:not(.hidden) .panel-card { width: min(1080px, calc(100vw - 48px)); }
+.future-ui :is(.panel-card h2, #about h2, .intro-card h2, #help h3) { color: var(--ink); letter-spacing: -.035em; }
+.future-ui .panel-card h2 { font-size: clamp(24px, 2.5vw, 32px); padding-right: 34px; }
+.future-ui :is(.panel-close, #about .ab-close, #help header button) { color: var(--muted); }
+.future-ui .panel-close { width: 36px; height: 36px; border-radius: 10px; }
+.future-ui :is(#panel, #about, .cafe-order-overlay) { background: #020c17a8; }
+.future-ui :is(.bid-card, .doc, .chip, .mcard, #about .ab-kpis div, #about .ab-items div, .narmi p,
+ .panel-card .note, #help .tip, .opt, .person, .alloc, .next-step) {
+  background: #102a40; color: var(--ink); border-color: var(--line); border-radius: 12px;
+}
+.future-ui :is(.mcard, .opt, .bid-card) { border: 1px solid var(--line); }
+.future-ui :is(.mcard:hover, .bid-card:hover:not(:disabled), .opt:hover, .person:hover) {
+  border-color: var(--cyan); background: #173c53; box-shadow: 0 0 0 1px #54e4f533;
+}
+.future-ui :is(.chip.on, .opt.on, .bid-card.sel) { background: #164355; border-color: var(--cyan); }
+.future-ui .bid-card .ring b { background: #102a40; }
+.future-ui :is(.actions button, #about .ab-tabs button, .intro-btn, #repair-ui button, .cafe-order-card button) {
+  min-height: 44px; border: 1px solid #6dcfe44d; border-radius: 10px; background: #173348;
+  color: var(--ink); box-shadow: none; font-family: var(--font); font-weight: 700;
+}
+.future-ui :is(.actions button.primary, .actions button.review, .intro-btn.primary, .mg-btn:not(.ghost)) {
+  background: linear-gradient(110deg, #66edee, #40cdeb); color: #052333; border-color: #66edee;
+  box-shadow: 0 5px 20px #34d6ee1f;
+}
+.future-ui :is(.actions button.approve) { background: #194f42; color: #a6f7cf; border-color: #79e6b5; }
+.future-ui :is(.actions button.reject) { background: #522a3a; color: #ffb4ba; border-color: #ff969b; }
+.future-ui :is(.actions button, .intro-btn):active:not(:disabled) { transform: translateY(1px); box-shadow: none; }
+.future-ui #about .ab-tabs button.on { color: #062333; background: var(--cyan); }
+.future-ui kbd, .future-ui #help li kbd {
+  color: var(--cyan); background: #071b2d; border: 1px solid #6dcfe459; border-image: none;
+  border-radius: 5px; padding: 2px 6px; font: 700 12px/1.4 var(--font);
+}
+.future-ui #help-btn { top: 20px; right: 20px; padding: 8px 12px; }
+.future-ui #about-btn { top: 76px; right: 20px; padding: 10px 14px; }
+.future-ui #help { top: 132px; right: 20px; max-height: calc(100dvh - 150px); }
+.future-ui #nav { top: 20px; padding: 12px 18px; max-width: min(480px, 40vw); }
+.future-ui #nav .nav-arrow { background: none; font-size: 20px; border-radius: 50%; width: 32px; height: 32px; }
+.future-ui #nav.done .nav-arrow { background: none; }
+.future-ui #quest-tracker { left: 20px; top: 20px; bottom: auto; padding: 16px 18px; max-width: 280px; }
+.future-ui #quest-tracker h4 { letter-spacing: -.02em; font-size: 17px; margin-top: 0; }
+.future-ui #quest-tracker li span { border: 1px solid var(--line); background: #19394f; color: var(--ink); border-radius: 6px; }
+.future-ui #quest-tracker li.done span { background: var(--px-check) center / contain no-repeat; }
+.future-ui :is(#prompt, #sit-hint, #zone) { padding: 10px 18px; border-radius: 12px; }
+.future-ui #prompt { top: auto; bottom: 110px; font-size: 15px; }
+.future-ui #crosshair, .future-ui #crosshair.active { border-radius: 50%; box-shadow: 0 0 8px #071a2b; }
+.future-ui #crosshair.hand { border-radius: 50%; background: #54e4f51f; box-shadow: 0 0 14px #54e4f54d; }
+.future-ui #crosshair.hand::after { background: none; content: '+'; font-size: 22px; width: auto; height: auto; }
+.future-ui #talk { padding: 20px 26px 18px 132px; border-top-color: #54e4f577; }
+.future-ui #talk .who { border-radius: 6px; color: var(--cyan); background: #123d51; box-shadow: none; }
+.future-ui #talk p { line-height: 1.65; }
+.future-ui #talk p::after { content: ''; }
+.future-ui .hub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 20px 0; }
+.future-ui .mcard { padding: 18px; gap: 12px; min-height: 180px; }
+.future-ui .mcard.done { opacity: .85; }
+.future-ui .mtext { font-size: 16px; font-weight: 700; line-height: 1.6; }
+.future-ui :is(.mfrom, .mno, .mstat, .mtag) { font-size: 12px; }
+.future-ui .lvl { border-radius: 20px; padding: 3px 9px; }
+.future-ui .lvl.red { background: #ffca791a; color: #ffca79; border: 1px solid #ffca7966; }
+.future-ui .lvl.amber { background: #54e4f51a; color: var(--cyan); border: 1px solid #54e4f559; }
+.future-ui .lvl.gray { background: #b2c8d914; color: var(--muted); border: 1px solid #b2c8d94d; }
+.future-ui.panel-open #help-btn { visibility: hidden; }
+.future-ui .score-big { font-size: clamp(48px, 6vw, 80px); letter-spacing: -.06em; }
+.future-ui :is(.gauge, .timer, .hud-panel .bar) { border-radius: 20px; overflow: hidden; }
+.future-ui .panel-card .qn { background: #164355; color: var(--cyan); border-radius: 6px; }
+.future-ui .pps-brand { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; color: #a8c1d6; font-size: 13px; letter-spacing: .08em; }
+.future-ui .pps-brand img { width: 156px; height: 48px; object-fit: contain; background: #fff; border-radius: 8px; padding: 10px 14px; box-sizing: content-box; }
+.future-ui .hub-heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 22px; padding-right: 30px; }
+.future-ui .hub-heading img { width: 144px; height: 54px; object-fit: contain; background: #fff; border-radius: 8px; }
+.future-ui .hub-heading > div { display: grid; gap: 6px; width: min(240px, 45%); }
+.future-ui .hub-heading span { color: var(--muted); font-size: 12px; }
+.future-ui .hub-heading strong { font-size: 18px; }
+.future-ui progress { width: 100%; height: 6px; border: 0; border-radius: 20px; background: #25475c; accent-color: var(--cyan); }
+.future-ui progress::-webkit-progress-bar { background: #25475c; border-radius: 20px; }
+.future-ui progress::-webkit-progress-value { background: var(--cyan); border-radius: 20px; }
+.future-ui .mission-visual { display: flex; align-items: center; gap: 14px; padding: 12px 0; }
+.future-ui .mission-visual svg { flex: none; width: 44px; height: 44px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; background: #54e4f50a; fill: none; stroke: var(--cyan); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.future-ui .mission-visual strong { font-size: 21px; letter-spacing: -.04em; }
+.future-ui .mcard .mtext { color: var(--muted); font-size: 14px; font-weight: 500; }
+.future-ui #start { background: radial-gradient(ellipse at 20% 0%, #164052, #0b1c30 60%, #071222); }
+.future-ui .intro-page { padding-top: 36px; }
+.future-ui .intro-title { text-shadow: none; letter-spacing: -.045em; }
+.future-ui .intro-date span:first-child { color: var(--cyan); background: #54e4f514; border: 1px solid var(--line); border-radius: 20px; box-shadow: none; }
+.future-ui .intro-lead b { color: var(--cyan); }
+.future-ui .intro-card { padding: 22px 24px; }
+.future-ui :is(.intro-terms dl div, .goal-steps li, .goal-note, .intro-keys li.tip, .seg label) {
+  background: #102a40; color: var(--ink); border-color: var(--line); border-radius: 8px;
+}
+.future-ui .intro-terms dl { gap: 12px; }
+.future-ui .intro-terms dl div { padding: 14px 16px; border-left: 2px solid var(--cyan); }
+.future-ui .intro-terms dt { font-size: 16px; }
+.future-ui .intro-terms dd { font-size: 14px; line-height: 1.65; }
+.future-ui .set-row { border-bottom: 1px solid var(--line); }
+.future-ui .px-toggle { border-radius: 20px; border: 1px solid var(--line); background: #254052; }
+.future-ui .px-toggle::after { border-radius: 50%; box-shadow: none; top: 3px; }
+.future-ui .px-toggle:checked { background: #218b9e; }
+.future-ui .seg label:has(input:checked) { background: #1c5265; color: var(--cyan); }
+.future-ui :is(.goal-big.on, .goal-steps li.on, .goal-note.on) { background: #184354; box-shadow: 0 0 0 1px var(--cyan); }
+.future-ui .goal-note b { color: var(--amber); }
+/* 창고 HUD: 시야 중앙을 비우고 읽을 수 있는 카드로 정리한다. */
+.future-ui #hud { text-shadow: none; color: var(--ink); }
+.future-ui #hud .hud-frame { opacity: .18; }
+.future-ui #hud .hud-visor { opacity: .3; }
+.future-ui #hud .hud-reticle { width: 64px; height: 64px; margin: -32px 0 0 -32px; }
+.future-ui #hud :is(.spin, .spin2) { animation: none; }
+.future-ui #hud .hud-panel, .future-ui #hud .hud-bottom {
+  background: #0a1b2feb; border: 1px solid var(--line); border-radius: 14px; clip-path: none;
+  box-shadow: 0 8px 28px #0003; padding: 16px 18px;
+}
+.future-ui #hud .hud-left { left: 20px; top: auto; bottom: 170px; width: 230px; }
+.future-ui #hud .hud-right { right: 20px; top: auto; bottom: 130px; width: 230px; }
+.future-ui #hud .hud-panel h5 { font-size: 14px; margin-bottom: 10px; }
+.future-ui #hud .row { line-height: 1.9; }
+.future-ui #hud .row span { opacity: 1; color: var(--muted); }
+.future-ui #hud .hud-bottom { bottom: 24px; max-width: min(600px, calc(100vw - 40px)); min-width: 0; width: max-content; box-sizing: border-box; }
+.future-ui #hud .hud-radar { left: 20px; bottom: 24px; width: 120px; }
+.future-ui #hud .hud-radar canvas { width: 120px; height: 120px; }
+.future-ui #hud .hud-compass { top: 26px; }
+.future-ui #hud .hud-bracket span { background: #0a1b2fee; padding: 6px 10px; border-radius: 8px; top: -36px; font-size: 14px; }
+.future-ui #quest { top: 20px; left: 20px; right: auto; padding: 16px 18px; }
+/* 카페·수리·미니게임도 동일한 색과 버튼 규칙을 쓴다. */
+.future-ui .cafe-order-card { border-radius: 20px; }
+.future-ui .cafe-order-card h2 { color: var(--ink); }
+.future-ui .cafe-menu-item strong { font-size: 19px; }
+.future-ui .cafe-menu-grid { gap: 16px; }
+.future-ui .cafe-order-card .cafe-menu-item { background: #102a40; padding: 24px 18px; }
+.future-ui .cafe-order-card .cafe-menu-item:hover:not(:disabled) { border-color: var(--cyan); background: #173c53; }
+.future-ui .cafe-order-hint { bottom: 110px; }
+.future-ui .mg-stage { border: 1px solid var(--line); border-radius: 14px; }
+.future-ui .mg-stage .mg-card { background: linear-gradient(145deg, #142f47fa, #09192bfa); }
+.future-ui :is(.mg-btn, .mg-opt) { border-width: 1px; border-radius: 10px; }
+.future-ui .mg-stage .mg-card .mg-btn:not(.ghost) { color: #052333; }
+.future-ui :is(.arcade-intro .ai-big, .arcade-intro .ai-box, .arcade-intro .ai-done, .demo-box) {
+  color: var(--ink); background: #102a40; border: 1px solid var(--line); border-radius: 12px; box-shadow: none;
+}
+.future-ui :is(.arcade-intro .steps, .arcade-intro .ai-page, .arcade-intro .ai-done small) { color: var(--muted); }
+.future-ui .arcade-intro .ai-box h4 { color: var(--cyan); }
+.future-ui .arcade-intro .ai-box.warm h4 { color: var(--amber); }
+.future-ui .arcade-intro .ai-box.warm { background: #3d3429; }
+.future-ui :is(.p2, .ng) {
+  --p2-ink: #edf7ff; --p2-line: #6dcfe44d; --p2-mute: #b2c8d9; --p2-cyan: #54e4f5; --p2-red: #ff969b; --p2-green: #79e6b5;
+  --ng-ink: #edf7ff; --ng-mute: #b2c8d9; --ng-green: #79e6b5; --ng-red: #ff969b; --ng-amber: #ffca79;
+  color: var(--ink); font-family: var(--font);
+}
+.future-ui :is(.p2 b, .p2 kbd, .p2-btn, .p2-top, .p2-price, .p2-final b, .p2-stampmark, .p2-steps, .p2-molebar,
+ .ng b, .ng kbd, .ng-btn, .ng-top, .ng-value, .ng-final, .ng-round) { font-family: var(--font); }
+.future-ui .panel-card:has(.p2) { background: linear-gradient(145deg, #142f47f5, #09192bf5); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--ui-shadow); }
+.future-ui .panel-card:has(.p2) .panel-close { color: var(--muted); }
+.future-ui :is(.p2-steps li, .p2-say p, .p2-howto div, .p2-env, .p2-rulecard, .p2-ok, .p2-molemsg, .p2-contract,
+ .p2-checks li, .p2-paper, .p2-track, .p2-spacetab, .p2-spacetab kbd, .p2-final,
+ .ng-partner, .ng-ask, .ng-res, .ng-rounds div, .ng-how, .ng-final, .ng-btn) {
+  background: #102a40; color: var(--ink); border-color: var(--line); border-width: 1px; border-radius: 10px; box-shadow: none;
+}
+.future-ui :is(.p2-btn, .ng-btn) { color: var(--ink); background: #19394e; border: 1px solid var(--line); border-radius: 10px; box-shadow: none; min-height: 44px; }
+.future-ui :is(.p2-btn.go, .ng-btn.go) { background: var(--cyan); color: #052333; }
+.future-ui :is(.p2-tag, .p2-score, .p2-rank, .p2-molebar, .ng-tag, .ng-round) { background: #123d51; color: var(--cyan); border-radius: 6px; }
+.future-ui :is(.p2-steps li.now, .p2-checks li.now, .p2-spacetab.down kbd) { background: #1c5265; color: var(--ink); border-color: var(--cyan); box-shadow: none; }
+.future-ui .p2-contract.out { background: repeating-linear-gradient(45deg, #352435 0 10px, #442c3d 10px 20px); }
+.future-ui .p2-track .zone { background: #2c806b; }
+.future-ui .p2-track .seal { background: #0a1b2fe8; }
+.future-ui .p2-hole > kbd { color: #fff; opacity: 1; }
+.future-ui .p2-mole .tag { color: #102a40; }
+.future-ui .p2-spacetab small { color: var(--muted); }
+.future-ui :is(.p2-final div, .p2-learn, .p2-hitmark) { background: #102a40; border-color: var(--line); border-radius: 10px; }
+.future-ui .p2-after.good { background: #153e37; }
+.future-ui .p2-after.meh { background: #403624; }
+.future-ui :is(.p2-after.bad, .p2-checks li.now.warn, .p2-btn.stop) { background: #442c3d; color: #ffb4ba; }
+.future-ui .p2-face { color: #052333; border-radius: 6px; font-family: var(--font); }
+.future-ui .p2-mole .tag { font-family: var(--font); }
+.future-ui :is(.ng-card, .ng-table div, .ng-learn, .db-meters > div, .db-bubble, .fc-proof, .fc-yes, .fc-no) {
+  background: #102a40; color: var(--ink); border: 1px solid var(--line); border-radius: 10px; box-shadow: none;
+}
+.future-ui .ng-card.sel { background: #1c5265; border-color: var(--cyan); }
+.future-ui .ng-bar { background: repeating-linear-gradient(90deg, #132c41 0 24px, #163247 24px 48px); border: 1px solid var(--line); border-radius: 12px; }
+.future-ui :is(.ng-timebar, .db-bar) { background: #071b2d; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.future-ui .ng-bar::after { background: #89c9d6; height: 3px; }
+.future-ui .ng-res.good { background: #153e37; }
+.future-ui .ng-res.soft { background: #403624; }
+.future-ui :is(.ng-res.greedy, .ng-res.break) { background: #442c3d; }
+.future-ui :is(.db-num, .fc-logo) { font-family: var(--font); border-radius: 6px; }
+.future-ui .fc-proof { border-left: 3px solid var(--amber); }
+.future-ui .i { width: 24px; height: 24px; border-radius: 50%; background-size: contain; }
+.future-ui :is(#help-btn, #about-btn) { min-height: 42px; }
+.future-ui #quest-tracker h4 { white-space: nowrap; }
+.future-ui .ng { min-height: min(650px, calc(100dvh - 180px)); }
+@media (max-width: 1000px) {
+  .future-ui #nav { top: 16px; max-width: 32vw; }
+  .future-ui #nav small, .future-ui #nav .nav-dist { display: none; }
+  .future-ui #quest-tracker { max-width: 210px; }
+  .future-ui .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .future-ui #nav { top: 310px; max-width: calc(100vw - 40px); }
+  .future-ui #quest-tracker { max-width: 180px; padding: 10px 12px; }
+  .future-ui :is(.panel-card, #about .ab-card) { padding: 22px 18px; }
+  .future-ui #panel:not(.hidden) .panel-card { width: calc(100vw - 24px); }
+  .future-ui .mcard { min-height: 0; padding: 14px; }
+  .future-ui #talk { padding-left: 86px; }
+  .future-ui #hud .hud-panel { display: none; }
+  .future-ui #hud .hud-radar { display: none; }
+  .future-ui .pps-brand { flex-wrap: wrap; gap: 10px; }
+}
+@media (max-width: 480px) { .future-ui .hub-grid { grid-template-columns: 1fr; } }
+@media (max-height: 640px) { .future-ui #hud .hud-left { display: none; } }
+@media (max-width: 760px) and (max-height: 640px) {
+  .future-ui #quest-tracker ul { max-height: 130px; overflow-y: auto; }
+  .future-ui #nav { top: auto; bottom: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .future-ui *, .future-ui *::before, .future-ui *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* 키오스크 자세한 설명: 글씨를 키우고 살짝 아래로 */
+.panel-card:has(.kd-form) { margin-top: 48px; }
+.panel-card .kd-form { font-size: 1.3em; line-height: 1.6; gap: 12px 18px; }
+.panel-card .kd-form b { font-size: 1.05em; }
+.panel-card:has(.kd-form) .meta { font-size: 1.1em; }

@@ -1,0 +1,98 @@
+
+.design-meeting{--paper:#fff8e9;--ink:#20323e;--navy:#183845;--line:#d7d5c4;--cyan:#007c86;--orange:#e87919;--green:#287558;--soft:#edf3ec;background:var(--paper);color:var(--ink);font:15px/1.55 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;border:2px solid var(--ink);box-sizing:border-box;overflow:hidden}
+
+.design-meeting *{box-sizing:border-box}
+.design-meeting button{font:inherit;color:inherit}
+.design-meeting h2,.design-meeting h3,.design-meeting p{margin:0}
+.design-meeting h2{font-size:23px;letter-spacing:-1px}
+.design-meeting h3{font-size:21px}
+.design-meeting .meeting-top{display:flex;justify-content:space-between;align-items:center;background:var(--navy);color:#f8f2df;padding:20px 26px;padding-right:105px}
+.design-meeting .eyebrow{font-size:12px;letter-spacing:1px;color:var(--cyan)}
+.design-meeting .meeting-top .eyebrow{color:#a2d5ca}
+.design-meeting .sample{border:1px solid #7a9b9f;padding:3px 8px;font-size:12px;white-space:nowrap}
+.design-meeting .mission-line{display:flex;gap:12px;align-items:center;padding:13px 24px;border-bottom:1px solid var(--line);font-size:14px}
+.design-meeting .step{background:#f1dfbd;padding:3px 8px;white-space:nowrap;font-size:12px}
+.design-meeting .meeting-layout{display:grid;grid-template-columns:minmax(0,1.38fr) minmax(290px,1fr)}
+.design-meeting .design-stage{padding:22px 24px;border-right:1px solid var(--line);min-width:0}
+.design-meeting .stage-heading{display:flex;justify-content:space-between;gap:10px;font-size:12px;flex-wrap:wrap}
+.design-meeting .live{color:var(--green)}
+.design-meeting .model-wrap{background:#edf2e9;margin-top:12px;padding:10px 2px 12px;text-align:center;border-radius:3px}
+.design-meeting .building{display:block;width:100%;height:auto}
+.design-meeting .model-label{font-size:13px;fill:#20323e;font-family:inherit}
+.design-meeting .model-name{font-size:15px;fill:#20323e;font-family:inherit}
+.design-meeting .model-caption{font-size:11px;color:#526963}
+.design-meeting .facade,.design-meeting .garden,.design-meeting .ramp{transition:opacity .25s}
+.design-meeting .hall-wing{transform-origin:335px 200px;transition:transform .3s}
+.design-meeting .budget-row{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+.design-meeting .budget-row>div:first-child>span{display:block;font-size:12px}
+.design-meeting .current-budget{font-size:32px;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.design-meeting .current-budget span{font-size:14px;margin-left:5px;font-weight:400}
+.design-meeting .budget-goal{text-align:right;font-size:12px}
+.design-meeting .budget-gap{color:#a04b23}
+.design-meeting .budget-track{position:relative;background:#e2e4d6;height:8px;margin-top:8px}
+.design-meeting .budget-fill{height:100%;width:100%;background:var(--orange);transition:width .3s,background .3s}
+.design-meeting .limit-mark{position:absolute;left:88%;top:-3px;width:2px;height:14px;background:var(--ink)}
+.design-meeting .participants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:24px}
+.design-meeting .person{display:flex;align-items:center;justify-content:center;gap:7px;background:#f7f2e4;border:1px solid var(--line);padding:11px 5px;text-align:left;font-size:12px}
+.design-meeting .person:hover{background:#eee7d6}
+.design-meeting .person[aria-pressed=true]{border-color:var(--cyan);background:#e4eeea}
+.design-meeting .avatar{font-size:23px}
+.design-meeting small{display:block;font-size:10px;color:#60706e}
+.design-meeting .person svg{width:13px;height:13px;flex-shrink:0}
+.design-meeting .speech{margin-top:10px;padding:13px 15px;background:#e7efeb;min-height:98px;border-left:3px solid var(--cyan);font-size:13px}
+.design-meeting .speaker{font-size:12px;color:var(--cyan)}
+.design-meeting .quote{margin-top:5px}
+.design-meeting .proposal-panel{padding:22px;display:flex;flex-direction:column;gap:10px}
+.design-meeting .proposal-title{margin-bottom:5px}
+.design-meeting .proposal-title p{font-size:12px;color:#65716a;margin-top:6px}
+.design-meeting .proposal{display:block;width:100%;background:#fffdf7;border:1px solid var(--line);padding:13px 14px;text-align:left;border-radius:2px}
+.design-meeting .proposal:hover{border-color:#6b8e89}
+.design-meeting .proposal[aria-pressed=true]{background:#e6f0e8;border-color:var(--green);box-shadow:inset 3px 0 var(--green)}
+.design-meeting .proposal[data-choice=access][aria-pressed=true]{background:#f9e9df;border-color:#ac5536;box-shadow:inset 3px 0 #ac5536}
+.design-meeting .proposal-head{display:flex;justify-content:space-between;gap:8px;font-size:13px}
+.design-meeting .proposal-head>span{white-space:nowrap;color:var(--green);font-variant-numeric:tabular-nums}
+.design-meeting .proposal-note{display:block;font-size:12px;color:#63716b;margin-top:6px}
+.design-meeting .choice-state{display:block;margin-top:9px;color:var(--cyan);font-size:11px}
+.design-meeting .decision{margin-top:auto;padding-top:13px}
+.design-meeting .safety{display:flex;gap:7px;align-items:center;font-size:12px;margin-bottom:12px;color:var(--green)}
+.design-meeting .safety svg{width:16px;height:16px}
+.design-meeting .confirm{display:flex;justify-content:space-between;width:100%;background:var(--navy);color:#fff8e9;border:0;padding:14px;font-size:13px}
+.design-meeting .confirm:hover{background:#285261}
+.design-meeting .meeting-bottom{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding:11px 24px;font-size:11px;color:#68746d}
+.design-meeting .outcome{padding:20px 24px;background:#e6eee0;border-top:1px solid var(--line)}
+.design-meeting .outcome strong{display:block;margin-bottom:6px;font-size:18px}
+.design-meeting .outcome p{font-size:14px}
+.design-meeting button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+@media(max-width:700px){.design-meeting .meeting-layout{grid-template-columns:1fr}
+.design-meeting .design-stage{border-right:0;border-bottom:1px solid var(--line)}
+.design-meeting .meeting-top{padding-left:18px}
+.design-meeting .mission-line{align-items:flex-start;padding:13px 18px}
+.design-meeting .design-stage,.design-meeting .proposal-panel{padding:18px}
+.design-meeting .participants{gap:4px}
+.design-meeting .person{flex-direction:column;text-align:center}
+.design-meeting .person svg{display:none}
+.design-meeting .person small{font-size:11px}
+.design-meeting .proposal{min-height:92px}
+}
+
+@media(prefers-reduced-motion:reduce){.design-meeting *{transition:none!important}
+}
+
+.panel-card:has(.design-meeting){background:#fff8e9;color:#20323e}
+#panel .design-meeting .meeting-top h2{color:#fff8e9}
+
+.design-meeting .design-feedback{padding:16px 24px;background:#f7e8d8;color:#793919;border-top:1px solid var(--line)}
+
+.design-meeting .design-score{margin:12px 0;font-size:16px;font-weight:700}
+
+.design-meeting [data-design-again]{padding:10px 16px;margin-top:14px;background:var(--paper);border:1px solid var(--green);color:var(--green)}
+
+.design-meeting button:disabled{cursor:default;opacity:.7}
+
+.design-meeting .person small{font-size:11px}
+
+.design-meeting .building{max-height:380px}
+
+.design-meeting .person [data-lucide]{font-style:normal}
+

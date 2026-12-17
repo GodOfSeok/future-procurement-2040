@@ -1,0 +1,21 @@
+.cafe-order-overlay{position:fixed;inset:0;z-index:160;display:grid;place-items:center;background:rgba(3,15,22,.54);backdrop-filter:blur(9px);padding:22px;box-sizing:border-box;font-family:"Malgun Gothic",sans-serif;color:#edf7f3}
+.cafe-order-overlay[hidden],.cafe-order-hint[hidden],.cafe-order-status[hidden]{display:none}
+.cafe-order-card{width:min(760px,100%);max-height:90vh;overflow:auto;padding:32px;border:1px solid #78ddd899;border-radius:26px;background:linear-gradient(145deg,#15373fed,#071b25f5);box-shadow:0 28px 90px #0008, inset 0 1px #d0ffff33;box-sizing:border-box;outline:none}
+.cafe-order-card header,.cafe-order-card footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.cafe-eyebrow{font-size:12px;letter-spacing:.2em;color:#8dd7cc}
+.cafe-order-card button{font:inherit;cursor:pointer;color:inherit;border:1px solid #8ae3da55;background:#ffffff0a;border-radius:12px;padding:10px 15px}
+.cafe-order-card button:focus-visible{outline:3px solid #7ce7dc;outline-offset:3px}
+.cafe-order-card h2{font-size:38px;line-height:1.35;letter-spacing:-.04em;margin:22px 0 12px}.cafe-order-card em{color:#a9e3ca;font-style:normal}
+.cafe-order-intro{color:#aec7c8;font-size:14px;margin-bottom:24px;line-height:1.7}
+.cafe-menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cafe-order-card .cafe-menu-item{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:12px;padding:20px 17px;background:#ecfff409;min-width:0}
+.cafe-menu-item:hover:not(:disabled){border-color:#8ee3d1;background:#9ce3d51c;transform:translateY(-2px)}.cafe-menu-item:disabled{opacity:.48;cursor:default}
+.cafe-menu-icon{font-size:30px}.cafe-menu-item strong{font-size:18px}.cafe-menu-item small{font-size:12px;color:#b3c7c9;line-height:1.7}.cafe-menu-select{font-size:12px;color:#9ee6cf;margin-top:auto}
+.cafe-delivery-progress{margin:22px 0;padding:16px;border:1px solid #72d9c64d;border-radius:14px;background:#7fe6c60a;font-size:14px;line-height:1.6}.cafe-delivery-progress>div{display:flex;gap:8px;margin-top:14px}.cafe-delivery-progress span{flex:1;border-top:3px solid #435b64;padding-top:7px;color:#8da4ad;font-size:12px}.cafe-delivery-progress .active{color:#b9f2db;border-color:#81dfb8}
+.cafe-order-card footer{margin-top:24px;font-size:12px;color:#a0b8bb;line-height:1.8}.cafe-order-card footer button{color:#e0f9eb}
+.cafe-order-hint,.cafe-order-status{position:fixed;z-index:130;border:1px solid #8ee3d15c;border-radius:14px;background:#0c2934ed;color:#c9f8e9;padding:12px 18px;font:14px "Malgun Gothic",sans-serif;pointer-events:none;box-shadow:0 8px 28px #0004}
+.cafe-order-hint{bottom:105px;left:50%;transform:translateX(-50%);white-space:nowrap}.cafe-order-status{right:22px;bottom:28px;max-width:340px;line-height:1.7}
+.cafe-wait-choices{margin-top:24px;padding-top:16px;border-top:1px solid #8ae3da33}.cafe-wait-choices p{font-size:13px;color:#a5c8c7}.cafe-wait-choices>div{display:flex;flex-wrap:wrap;gap:8px}.cafe-wait-choices button{flex:1;white-space:nowrap;font-size:13px}.cafe-reading-body{font-size:18px;line-height:2;color:#d4e9e7;margin:28px 0;word-break:keep-all}
+.cafe-coffee-mood{position:fixed;left:24px;top:36%;z-index:170;max-width:min(340px,calc(100vw - 64px));padding:20px 22px;border:1px solid #a3e3c37a;border-left:4px solid #a1e6bd;border-radius:16px;background:linear-gradient(130deg,#153b36f5,#11272ff5);color:#e7ffed;font:600 17px/1.8 "Malgun Gothic",sans-serif;box-shadow:0 14px 40px #0005;pointer-events:none;animation:cafe-mood-in .4s ease-out}
+.cafe-coffee-mood[hidden]{display:none}@keyframes cafe-mood-in{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:620px){.cafe-order-card{padding:20px}.cafe-order-card h2{font-size:29px}.cafe-menu-grid{grid-template-columns:1fr}.cafe-order-card .cafe-menu-item{display:grid;grid-template-columns:40px 1fr;gap:6px 12px}.cafe-menu-item small,.cafe-menu-select{grid-column:2}.cafe-menu-icon{grid-row:1/4}.cafe-order-card footer{flex-wrap:wrap}.cafe-order-hint{font-size:12px;white-space:normal;width:75%;text-align:center}}

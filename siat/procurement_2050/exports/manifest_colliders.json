@@ -1,0 +1,3548 @@
+[
+ {
+  "name": "COLROOT_BOOTH_AI_REVIEW",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   10.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -10.0
+  ],
+  "props": {
+   "type": "collider_root",
+   "booth_id": "AI_REVIEW"
+  }
+ },
+ {
+  "name": "COLROOT_BOOTH_REQUEST",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "type": "collider_root",
+   "booth_id": "REQUEST"
+  }
+ },
+ {
+  "name": "COLROOT_BOOTH_SUPPLY",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "type": "collider_root",
+   "booth_id": "SUPPLY"
+  }
+ },
+ {
+  "name": "COLROOT_TELEOP",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "collider_root",
+   "booth_id": "TELEOP"
+  }
+ },
+ {
+  "name": "COL_BENCH_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   7.0,
+   -8.5,
+   0.23
+  ],
+  "world_location_gltf": [
+   7.0,
+   0.23,
+   8.5
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.0,
+    0.55,
+    0.46
+   ]
+  },
+  "mesh": "COL_BENCH_E",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   6.725,
+   -9.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   7.275,
+   -7.5,
+   0.46
+  ]
+ },
+ {
+  "name": "COL_BENCH_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -7.0,
+   -8.5,
+   0.23
+  ],
+  "world_location_gltf": [
+   -7.0,
+   0.23,
+   8.5
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.0,
+    0.55,
+    0.46
+   ]
+  },
+  "mesh": "COL_BENCH_W",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -7.275,
+   -9.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   -6.725,
+   -7.5,
+   0.46
+  ]
+ },
+ {
+  "name": "COL_BOOTH_AI_REVIEW_BACK",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_AI_REVIEW",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   15.5,
+   1.8
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.8,
+   -15.5
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    7.8,
+    1.0,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_AI_REVIEW_BACK",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -3.9,
+   15.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   3.9,
+   16.0,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_BOOTH_AI_REVIEW_CANOPY",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_AI_REVIEW",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   12.775,
+   3.625
+  ],
+  "world_location_gltf": [
+   0.0,
+   3.625,
+   -12.775
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    8.3,
+    6.45,
+    0.65
+   ]
+  },
+  "mesh": "COL_BOOTH_AI_REVIEW_CANOPY",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -4.15,
+   9.55,
+   3.3
+  ],
+  "world_bbox_max": [
+   4.15,
+   16.0,
+   3.95
+  ]
+ },
+ {
+  "name": "COL_BOOTH_AI_REVIEW_DESK_1",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_AI_REVIEW",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -1.0767,
+   12.1831,
+   0.5
+  ],
+  "world_location_gltf": [
+   -1.0767,
+   0.5,
+   -12.1831
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.4523,
+    0.81,
+    1.0
+   ]
+  },
+  "mesh": "COL_BOOTH_AI_REVIEW_DESK_1",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -1.893,
+   11.406,
+   0.0
+  ],
+  "world_bbox_max": [
+   -0.26,
+   12.96,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_BOOTH_AI_REVIEW_DESK_2",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_AI_REVIEW",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   12.575,
+   0.5
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.5,
+   -12.575
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.4523,
+    0.81,
+    1.0
+   ]
+  },
+  "mesh": "COL_BOOTH_AI_REVIEW_DESK_2",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -0.726,
+   12.17,
+   0.0
+  ],
+  "world_bbox_max": [
+   0.726,
+   12.98,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_BOOTH_AI_REVIEW_DESK_3",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_AI_REVIEW",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   1.0767,
+   12.1831,
+   0.5
+  ],
+  "world_location_gltf": [
+   1.0767,
+   0.5,
+   -12.1831
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.4523,
+    0.81,
+    1.0
+   ]
+  },
+  "mesh": "COL_BOOTH_AI_REVIEW_DESK_3",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   0.26,
+   11.406,
+   0.0
+  ],
+  "world_bbox_max": [
+   1.893,
+   12.96,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_BOOTH_AI_REVIEW_SIDE_L",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_AI_REVIEW",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -3.875,
+   12.89,
+   1.8
+  ],
+  "world_location_gltf": [
+   -3.875,
+   1.8,
+   -12.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.3,
+    5.42,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_AI_REVIEW_SIDE_L",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -4.025,
+   10.18,
+   0.0
+  ],
+  "world_bbox_max": [
+   -3.725,
+   15.6,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_BOOTH_AI_REVIEW_SIDE_R",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_AI_REVIEW",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   3.875,
+   12.89,
+   1.8
+  ],
+  "world_location_gltf": [
+   3.875,
+   1.8,
+   -12.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.3,
+    5.42,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_AI_REVIEW_SIDE_R",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   3.725,
+   10.18,
+   0.0
+  ],
+  "world_bbox_max": [
+   4.025,
+   15.6,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_BOOTH_REQUEST_BACK",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -15.5,
+   -0.0,
+   1.8
+  ],
+  "world_location_gltf": [
+   -15.5,
+   1.8,
+   0.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    7.8,
+    1.0,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_REQUEST_BACK",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   -3.9,
+   0.0
+  ],
+  "world_bbox_max": [
+   -15.0,
+   3.9,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_BOOTH_REQUEST_CANOPY",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -12.775,
+   -0.0,
+   3.625
+  ],
+  "world_location_gltf": [
+   -12.775,
+   3.625,
+   0.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    8.3,
+    6.45,
+    0.65
+   ]
+  },
+  "mesh": "COL_BOOTH_REQUEST_CANOPY",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   -4.15,
+   3.3
+  ],
+  "world_bbox_max": [
+   -9.55,
+   4.15,
+   3.95
+  ]
+ },
+ {
+  "name": "COL_BOOTH_REQUEST_CHAIR_1",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -14.05,
+   -2.15,
+   0.475
+  ],
+  "world_location_gltf": [
+   -14.05,
+   0.475,
+   2.15
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.52,
+    0.52,
+    0.95
+   ]
+  },
+  "mesh": "COL_BOOTH_REQUEST_CHAIR_1",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -14.31,
+   -2.41,
+   0.0
+  ],
+  "world_bbox_max": [
+   -13.79,
+   -1.89,
+   0.95
+  ]
+ },
+ {
+  "name": "COL_BOOTH_REQUEST_CHAIR_2",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -14.05,
+   2.15,
+   0.475
+  ],
+  "world_location_gltf": [
+   -14.05,
+   0.475,
+   -2.15
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.52,
+    0.52,
+    0.95
+   ]
+  },
+  "mesh": "COL_BOOTH_REQUEST_CHAIR_2",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -14.31,
+   1.89,
+   0.0
+  ],
+  "world_bbox_max": [
+   -13.79,
+   2.41,
+   0.95
+  ]
+ },
+ {
+  "name": "COL_BOOTH_REQUEST_NEGO_CONSOLE",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -12.36,
+   -0.0,
+   0.5
+  ],
+  "world_location_gltf": [
+   -12.36,
+   0.5,
+   0.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.38,
+    0.52,
+    1.0
+   ]
+  },
+  "mesh": "COL_BOOTH_REQUEST_NEGO_CONSOLE",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -12.62,
+   -0.69,
+   0.0
+  ],
+  "world_bbox_max": [
+   -12.1,
+   0.69,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_BOOTH_REQUEST_NEGO_TABLE",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -14.05,
+   -0.0,
+   0.38
+  ],
+  "world_location_gltf": [
+   -14.05,
+   0.38,
+   0.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.12,
+    1.12,
+    0.76
+   ]
+  },
+  "mesh": "COL_BOOTH_REQUEST_NEGO_TABLE",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -14.61,
+   -0.56,
+   0.0
+  ],
+  "world_bbox_max": [
+   -13.49,
+   0.56,
+   0.76
+  ]
+ },
+ {
+  "name": "COL_BOOTH_REQUEST_SIDE_L",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -12.89,
+   -3.875,
+   1.8
+  ],
+  "world_location_gltf": [
+   -12.89,
+   1.8,
+   3.875
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.3,
+    5.42,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_REQUEST_SIDE_L",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -15.6,
+   -4.025,
+   0.0
+  ],
+  "world_bbox_max": [
+   -10.18,
+   -3.725,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_BOOTH_REQUEST_SIDE_R",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -12.89,
+   3.875,
+   1.8
+  ],
+  "world_location_gltf": [
+   -12.89,
+   1.8,
+   -3.875
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.3,
+    5.42,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_REQUEST_SIDE_R",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -15.6,
+   3.725,
+   0.0
+  ],
+  "world_bbox_max": [
+   -10.18,
+   4.025,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_BOOTH_SUPPLY_BACK",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_SUPPLY",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   15.5,
+   -0.0,
+   1.8
+  ],
+  "world_location_gltf": [
+   15.5,
+   1.8,
+   0.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    7.8,
+    1.0,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_SUPPLY_BACK",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   15.0,
+   -3.9,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.0,
+   3.9,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_BOOTH_SUPPLY_CANOPY",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_SUPPLY",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.775,
+   -0.0,
+   3.625
+  ],
+  "world_location_gltf": [
+   12.775,
+   3.625,
+   0.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    8.3,
+    6.45,
+    0.65
+   ]
+  },
+  "mesh": "COL_BOOTH_SUPPLY_CANOPY",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   9.55,
+   -4.15,
+   3.3
+  ],
+  "world_bbox_max": [
+   16.0,
+   4.15,
+   3.95
+  ]
+ },
+ {
+  "name": "COL_BOOTH_SUPPLY_SIDE_L",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_SUPPLY",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.89,
+   3.875,
+   1.8
+  ],
+  "world_location_gltf": [
+   12.89,
+   1.8,
+   -3.875
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.3,
+    5.42,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_SUPPLY_SIDE_L",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   10.18,
+   3.725,
+   0.0
+  ],
+  "world_bbox_max": [
+   15.6,
+   4.025,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_BOOTH_SUPPLY_SIDE_R",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_SUPPLY",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.89,
+   -3.875,
+   1.8
+  ],
+  "world_location_gltf": [
+   12.89,
+   1.8,
+   3.875
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.3,
+    5.42,
+    3.6
+   ]
+  },
+  "mesh": "COL_BOOTH_SUPPLY_SIDE_R",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   10.18,
+   -4.025,
+   0.0
+  ],
+  "world_bbox_max": [
+   15.6,
+   -3.725,
+   3.6
+  ]
+ },
+ {
+  "name": "COL_CEILING_HALL",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   1.0,
+   7.15
+  ],
+  "world_location_gltf": [
+   0.0,
+   7.15,
+   -1.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    32.6,
+    30.6,
+    0.3
+   ]
+  },
+  "mesh": "COL_CEILING_HALL",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.3,
+   -14.3,
+   7.0
+  ],
+  "world_bbox_max": [
+   16.3,
+   16.3,
+   7.3
+  ]
+ },
+ {
+  "name": "COL_CEILING_VESTIBULE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   -16.65,
+   4.3
+  ],
+  "world_location_gltf": [
+   0.0,
+   4.3,
+   16.65
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    8.6,
+    5.3,
+    0.2
+   ]
+  },
+  "mesh": "COL_CEILING_VESTIBULE",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -4.3,
+   -19.3,
+   4.2
+  ],
+  "world_bbox_max": [
+   4.3,
+   -14.0,
+   4.4
+  ]
+ },
+ {
+  "name": "COL_ENTRANCE_PORTAL_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   3.6,
+   -13.8,
+   2.5
+  ],
+  "world_location_gltf": [
+   3.6,
+   2.5,
+   13.8
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.2,
+    0.4,
+    5.0
+   ]
+  },
+  "mesh": "COL_ENTRANCE_PORTAL_E",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   3.0,
+   -14.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   4.2,
+   -13.6,
+   5.0
+  ]
+ },
+ {
+  "name": "COL_ENTRANCE_PORTAL_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -3.6,
+   -13.8,
+   2.5
+  ],
+  "world_location_gltf": [
+   -3.6,
+   2.5,
+   13.8
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.2,
+    0.4,
+    5.0
+   ]
+  },
+  "mesh": "COL_ENTRANCE_PORTAL_W",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -4.2,
+   -14.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   -3.0,
+   -13.6,
+   5.0
+  ]
+ },
+ {
+  "name": "COL_EXHIBIT_NE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   15.915,
+   8.0,
+   2.65
+  ],
+  "world_location_gltf": [
+   15.915,
+   2.65,
+   -8.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    7.3,
+    0.17,
+    3.7
+   ],
+   "improve": 1,
+   "ui_slot": "work_progress",
+   "role": "업무 진행 현황판 (날짜별 업무 진행 예시, 움직이는 화면)"
+  },
+  "mesh": "COL_EXHIBIT_NE",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   15.83,
+   4.35,
+   0.8
+  ],
+  "world_bbox_max": [
+   16.0,
+   11.65,
+   4.5
+  ]
+ },
+ {
+  "name": "COL_EXHIBIT_NW",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -15.915,
+   8.0,
+   2.15
+  ],
+  "world_location_gltf": [
+   -15.915,
+   2.15,
+   -8.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    4.9,
+    0.17,
+    2.5
+   ],
+   "improve": 1,
+   "removable_for_slot": "ANCHOR_BOOTH_SLOT_FUTURE_NW"
+  },
+  "mesh": "COL_EXHIBIT_NW",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   5.55,
+   0.9
+  ],
+  "world_bbox_max": [
+   -15.83,
+   10.45,
+   3.4
+  ]
+ },
+ {
+  "name": "COL_EXHIBIT_S_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   7.5,
+   -13.915,
+   1.85
+  ],
+  "world_location_gltf": [
+   7.5,
+   1.85,
+   13.915
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.2,
+    0.17,
+    1.6
+   ],
+   "improve": 1
+  },
+  "mesh": "COL_EXHIBIT_S_E",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   6.4,
+   -14.0,
+   1.05
+  ],
+  "world_bbox_max": [
+   8.6,
+   -13.83,
+   2.65
+  ]
+ },
+ {
+  "name": "COL_EXHIBIT_S_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -7.5,
+   -13.915,
+   1.85
+  ],
+  "world_location_gltf": [
+   -7.5,
+   1.85,
+   13.915
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.2,
+    0.17,
+    1.6
+   ],
+   "improve": 1
+  },
+  "mesh": "COL_EXHIBIT_S_W",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -8.6,
+   -14.0,
+   1.05
+  ],
+  "world_bbox_max": [
+   -6.4,
+   -13.83,
+   2.65
+  ]
+ },
+ {
+  "name": "COL_FLOOR_HALL",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   1.0,
+   -0.1
+  ],
+  "world_location_gltf": [
+   0.0,
+   -0.1,
+   -1.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    32.6,
+    30.6,
+    0.2
+   ]
+  },
+  "mesh": "COL_FLOOR_HALL",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.3,
+   -14.3,
+   -0.2
+  ],
+  "world_bbox_max": [
+   16.3,
+   16.3,
+   0.0
+  ]
+ },
+ {
+  "name": "COL_FLOOR_VESTIBULE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   -16.8,
+   -0.1
+  ],
+  "world_location_gltf": [
+   0.0,
+   -0.1,
+   16.8
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    8.6,
+    5.0,
+    0.2
+   ]
+  },
+  "mesh": "COL_FLOOR_VESTIBULE",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -4.3,
+   -19.3,
+   -0.2
+  ],
+  "world_bbox_max": [
+   4.3,
+   -14.3,
+   0.0
+  ]
+ },
+ {
+  "name": "COL_KIOSK_COUNTER",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "collider": "convex",
+   "kind": "static",
+   "radius_m": 1.78,
+   "height_m": 1.02
+  },
+  "mesh": "COL_KIOSK_COUNTER",
+  "tris": 60,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -1.78,
+   -1.78,
+   0.0
+  ],
+  "world_bbox_max": [
+   1.78,
+   1.78,
+   1.02
+  ]
+ },
+ {
+  "name": "COL_NORTH_PORTAL_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   5.35,
+   15.7,
+   3.3
+  ],
+  "world_location_gltf": [
+   5.35,
+   3.3,
+   -15.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.7,
+    0.6,
+    6.6
+   ]
+  },
+  "mesh": "COL_NORTH_PORTAL_E",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   4.5,
+   15.4,
+   0.0
+  ],
+  "world_bbox_max": [
+   6.2,
+   16.0,
+   6.6
+  ]
+ },
+ {
+  "name": "COL_NORTH_PORTAL_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -5.35,
+   15.7,
+   3.3
+  ],
+  "world_location_gltf": [
+   -5.35,
+   3.3,
+   -15.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.7,
+    0.6,
+    6.6
+   ]
+  },
+  "mesh": "COL_NORTH_PORTAL_W",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -6.2,
+   15.4,
+   0.0
+  ],
+  "world_bbox_max": [
+   -4.5,
+   16.0,
+   6.6
+  ]
+ },
+ {
+  "name": "COL_PLANTER_ENTRY_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   4.9,
+   -12.9,
+   0.8
+  ],
+  "world_location_gltf": [
+   4.9,
+   0.8,
+   12.9
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.2,
+    1.2,
+    1.6
+   ]
+  },
+  "mesh": "COL_PLANTER_ENTRY_E",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   4.3,
+   -13.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   5.5,
+   -12.3,
+   1.6
+  ]
+ },
+ {
+  "name": "COL_PLANTER_ENTRY_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -4.9,
+   -12.9,
+   0.8
+  ],
+  "world_location_gltf": [
+   -4.9,
+   0.8,
+   12.9
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.2,
+    1.2,
+    1.6
+   ]
+  },
+  "mesh": "COL_PLANTER_ENTRY_W",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -5.5,
+   -13.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   -4.3,
+   -12.3,
+   1.6
+  ]
+ },
+ {
+  "name": "COL_PLANTER_SE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.0,
+   -10.4,
+   0.8
+  ],
+  "world_location_gltf": [
+   12.0,
+   0.8,
+   10.4
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.2,
+    1.2,
+    1.6
+   ]
+  },
+  "mesh": "COL_PLANTER_SE",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.4,
+   -11.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   12.6,
+   -9.8,
+   1.6
+  ]
+ },
+ {
+  "name": "COL_PLANTER_SW",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -12.0,
+   -10.4,
+   0.8
+  ],
+  "world_location_gltf": [
+   -12.0,
+   0.8,
+   10.4
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.2,
+    1.2,
+    1.6
+   ]
+  },
+  "mesh": "COL_PLANTER_SW",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -12.6,
+   -11.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   -11.4,
+   -9.8,
+   1.6
+  ]
+ },
+ {
+  "name": "COL_TELEOP_PEDESTAL_A",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   13.85,
+   1.7,
+   0.6
+  ],
+  "world_location_gltf": [
+   13.85,
+   0.6,
+   -1.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.32,
+    0.34,
+    1.2
+   ],
+   "narmi": 1
+  },
+  "mesh": "COL_TELEOP_PEDESTAL_A",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   13.68,
+   1.54,
+   0.0
+  ],
+  "world_bbox_max": [
+   14.02,
+   1.86,
+   1.2
+  ]
+ },
+ {
+  "name": "COL_TELEOP_PEDESTAL_B",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   13.85,
+   -1.7,
+   0.6
+  ],
+  "world_location_gltf": [
+   13.85,
+   0.6,
+   1.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.32,
+    0.34,
+    1.2
+   ],
+   "narmi": 1
+  },
+  "mesh": "COL_TELEOP_PEDESTAL_B",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   13.68,
+   -1.86,
+   0.0
+  ],
+  "world_bbox_max": [
+   14.02,
+   -1.54,
+   1.2
+  ]
+ },
+ {
+  "name": "COL_TELEOP_RAIL_A_BACK",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   13.53,
+   1.7,
+   0.5
+  ],
+  "world_location_gltf": [
+   13.53,
+   0.5,
+   -1.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.5,
+    0.14,
+    1.0
+   ],
+   "narmi": 1
+  },
+  "mesh": "COL_TELEOP_RAIL_A_BACK",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   13.46,
+   0.95,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.6,
+   2.45,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_TELEOP_RAIL_A_L",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.6,
+   2.67,
+   0.5
+  ],
+  "world_location_gltf": [
+   12.6,
+   0.5,
+   -2.67
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.14,
+    1.24,
+    1.0
+   ],
+   "narmi": 1
+  },
+  "mesh": "COL_TELEOP_RAIL_A_L",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.98,
+   2.6,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.22,
+   2.74,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_TELEOP_RAIL_A_R",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.6,
+   0.73,
+   0.5
+  ],
+  "world_location_gltf": [
+   12.6,
+   0.5,
+   -0.73
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.14,
+    1.24,
+    1.0
+   ],
+   "narmi": 1
+  },
+  "mesh": "COL_TELEOP_RAIL_A_R",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.98,
+   0.66,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.22,
+   0.8,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_TELEOP_RAIL_B_BACK",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   13.53,
+   -1.7,
+   0.5
+  ],
+  "world_location_gltf": [
+   13.53,
+   0.5,
+   1.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    1.5,
+    0.14,
+    1.0
+   ],
+   "narmi": 1
+  },
+  "mesh": "COL_TELEOP_RAIL_B_BACK",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   13.46,
+   -2.45,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.6,
+   -0.95,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_TELEOP_RAIL_B_L",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.6,
+   -0.73,
+   0.5
+  ],
+  "world_location_gltf": [
+   12.6,
+   0.5,
+   0.73
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.14,
+    1.24,
+    1.0
+   ],
+   "narmi": 1
+  },
+  "mesh": "COL_TELEOP_RAIL_B_L",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.98,
+   -0.8,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.22,
+   -0.66,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_TELEOP_RAIL_B_R",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.6,
+   -2.67,
+   0.5
+  ],
+  "world_location_gltf": [
+   12.6,
+   0.5,
+   2.67
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.14,
+    1.24,
+    1.0
+   ],
+   "narmi": 1
+  },
+  "mesh": "COL_TELEOP_RAIL_B_R",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.98,
+   -2.74,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.22,
+   -2.6,
+   1.0
+  ]
+ },
+ {
+  "name": "COL_VEST_WALL_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   4.15,
+   -16.65,
+   2.1
+  ],
+  "world_location_gltf": [
+   4.15,
+   2.1,
+   16.65
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.3,
+    5.3,
+    4.2
+   ]
+  },
+  "mesh": "COL_VEST_WALL_E",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   4.0,
+   -19.3,
+   0.0
+  ],
+  "world_bbox_max": [
+   4.3,
+   -14.0,
+   4.2
+  ]
+ },
+ {
+  "name": "COL_VEST_WALL_S",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   -19.15,
+   2.1
+  ],
+  "world_location_gltf": [
+   0.0,
+   2.1,
+   19.15
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    8.6,
+    0.3,
+    4.2
+   ],
+   "note": "sealed glass entry doors (visual only)"
+  },
+  "mesh": "COL_VEST_WALL_S",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -4.3,
+   -19.3,
+   0.0
+  ],
+  "world_bbox_max": [
+   4.3,
+   -19.0,
+   4.2
+  ]
+ },
+ {
+  "name": "COL_VEST_WALL_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -4.15,
+   -16.65,
+   2.1
+  ],
+  "world_location_gltf": [
+   -4.15,
+   2.1,
+   16.65
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.3,
+    5.3,
+    4.2
+   ]
+  },
+  "mesh": "COL_VEST_WALL_W",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -4.3,
+   -19.3,
+   0.0
+  ],
+  "world_bbox_max": [
+   -4.0,
+   -14.0,
+   4.2
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_NE_1",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   15.9252,
+   13.0518,
+   3.5
+  ],
+  "world_location_gltf": [
+   15.9252,
+   3.5,
+   -13.0518
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_NE_1",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   15.432,
+   11.879,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.419,
+   14.224,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_NE_2",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   14.8735,
+   14.8735,
+   3.5
+  ],
+  "world_location_gltf": [
+   14.8735,
+   3.5,
+   -14.8735
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_NE_2",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   13.912,
+   13.912,
+   0.0
+  ],
+  "world_bbox_max": [
+   15.835,
+   15.835,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_NE_3",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   13.0518,
+   15.9252,
+   3.5
+  ],
+  "world_location_gltf": [
+   13.0518,
+   3.5,
+   -15.9252
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_NE_3",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.879,
+   15.432,
+   0.0
+  ],
+  "world_bbox_max": [
+   14.224,
+   16.419,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_NW_1",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -13.0518,
+   15.9252,
+   3.5
+  ],
+  "world_location_gltf": [
+   -13.0518,
+   3.5,
+   -15.9252
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_NW_1",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -14.224,
+   15.432,
+   0.0
+  ],
+  "world_bbox_max": [
+   -11.879,
+   16.419,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_NW_2",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -14.8735,
+   14.8735,
+   3.5
+  ],
+  "world_location_gltf": [
+   -14.8735,
+   3.5,
+   -14.8735
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_NW_2",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -15.835,
+   13.912,
+   0.0
+  ],
+  "world_bbox_max": [
+   -13.912,
+   15.835,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_NW_3",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -15.9252,
+   13.0518,
+   3.5
+  ],
+  "world_location_gltf": [
+   -15.9252,
+   3.5,
+   -13.0518
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_NW_3",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.419,
+   11.879,
+   0.0
+  ],
+  "world_bbox_max": [
+   -15.432,
+   14.224,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_SE_1",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   13.0518,
+   -13.9252,
+   3.5
+  ],
+  "world_location_gltf": [
+   13.0518,
+   3.5,
+   13.9252
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_SE_1",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.879,
+   -14.419,
+   0.0
+  ],
+  "world_bbox_max": [
+   14.224,
+   -13.432,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_SE_2",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   14.8735,
+   -12.8735,
+   3.5
+  ],
+  "world_location_gltf": [
+   14.8735,
+   3.5,
+   12.8735
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_SE_2",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   13.912,
+   -13.835,
+   0.0
+  ],
+  "world_bbox_max": [
+   15.835,
+   -11.912,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_SE_3",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   15.9252,
+   -11.0518,
+   3.5
+  ],
+  "world_location_gltf": [
+   15.9252,
+   3.5,
+   11.0518
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_SE_3",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   15.432,
+   -12.224,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.419,
+   -9.879,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_SW_1",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -15.9252,
+   -11.0518,
+   3.5
+  ],
+  "world_location_gltf": [
+   -15.9252,
+   3.5,
+   11.0518
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_SW_1",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.419,
+   -12.224,
+   0.0
+  ],
+  "world_bbox_max": [
+   -15.432,
+   -9.879,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_SW_2",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -14.8735,
+   -12.8735,
+   3.5
+  ],
+  "world_location_gltf": [
+   -14.8735,
+   3.5,
+   12.8735
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_SW_2",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -15.835,
+   -13.835,
+   0.0
+  ],
+  "world_bbox_max": [
+   -13.912,
+   -11.912,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_CORNER_SW_3",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -13.0518,
+   -13.9252,
+   3.5
+  ],
+  "world_location_gltf": [
+   -13.0518,
+   3.5,
+   13.9252
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    2.3206,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_CORNER_SW_3",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -14.224,
+   -14.419,
+   0.0
+  ],
+  "world_bbox_max": [
+   -11.879,
+   -13.432,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_EAST",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   16.2,
+   1.0,
+   3.5
+  ],
+  "world_location_gltf": [
+   16.2,
+   3.5,
+   -1.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.4,
+    22.0,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_EAST",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   16.0,
+   -10.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.4,
+   12.0,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_ENTRANCE_LINTEL",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   -14.2,
+   5.5
+  ],
+  "world_location_gltf": [
+   0.0,
+   5.5,
+   14.2
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    6.0,
+    0.4,
+    3.0
+   ]
+  },
+  "mesh": "COL_WALL_ENTRANCE_LINTEL",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -3.0,
+   -14.4,
+   4.0
+  ],
+  "world_bbox_max": [
+   3.0,
+   -14.0,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_E_01",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   15.89,
+   -9.0,
+   3.5
+  ],
+  "world_location_gltf": [
+   15.89,
+   3.5,
+   9.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_E_01",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   15.77,
+   -9.25,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.01,
+   -8.75,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_E_02",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   15.89,
+   -6.5,
+   3.5
+  ],
+  "world_location_gltf": [
+   15.89,
+   3.5,
+   6.5
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_E_02",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   15.77,
+   -6.75,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.01,
+   -6.25,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_N_01",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -10.0,
+   15.89,
+   3.5
+  ],
+  "world_location_gltf": [
+   -10.0,
+   3.5,
+   -15.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_N_01",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -10.25,
+   15.77,
+   0.0
+  ],
+  "world_bbox_max": [
+   -9.75,
+   16.01,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_N_02",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -7.4,
+   15.89,
+   3.5
+  ],
+  "world_location_gltf": [
+   -7.4,
+   3.5,
+   -15.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_N_02",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -7.65,
+   15.77,
+   0.0
+  ],
+  "world_bbox_max": [
+   -7.15,
+   16.01,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_N_03",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   7.4,
+   15.89,
+   3.5
+  ],
+  "world_location_gltf": [
+   7.4,
+   3.5,
+   -15.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_N_03",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   7.15,
+   15.77,
+   0.0
+  ],
+  "world_bbox_max": [
+   7.65,
+   16.01,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_N_04",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   10.0,
+   15.89,
+   3.5
+  ],
+  "world_location_gltf": [
+   10.0,
+   3.5,
+   -15.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_N_04",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   9.75,
+   15.77,
+   0.0
+  ],
+  "world_bbox_max": [
+   10.25,
+   16.01,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_S_01",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -9.0,
+   -13.89,
+   3.5
+  ],
+  "world_location_gltf": [
+   -9.0,
+   3.5,
+   13.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_S_01",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -9.25,
+   -14.01,
+   0.0
+  ],
+  "world_bbox_max": [
+   -8.75,
+   -13.77,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_S_02",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -6.0,
+   -13.89,
+   3.5
+  ],
+  "world_location_gltf": [
+   -6.0,
+   3.5,
+   13.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_S_02",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -6.25,
+   -14.01,
+   0.0
+  ],
+  "world_bbox_max": [
+   -5.75,
+   -13.77,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_S_03",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   6.0,
+   -13.89,
+   3.5
+  ],
+  "world_location_gltf": [
+   6.0,
+   3.5,
+   13.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_S_03",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   5.75,
+   -14.01,
+   0.0
+  ],
+  "world_bbox_max": [
+   6.25,
+   -13.77,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_S_04",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   9.0,
+   -13.89,
+   3.5
+  ],
+  "world_location_gltf": [
+   9.0,
+   3.5,
+   13.89
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_S_04",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   8.75,
+   -14.01,
+   0.0
+  ],
+  "world_bbox_max": [
+   9.25,
+   -13.77,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_W_01",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -15.89,
+   -9.0,
+   3.5
+  ],
+  "world_location_gltf": [
+   -15.89,
+   3.5,
+   9.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_W_01",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.01,
+   -9.25,
+   0.0
+  ],
+  "world_bbox_max": [
+   -15.77,
+   -8.75,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_FIN_W_02",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -15.89,
+   -6.5,
+   3.5
+  ],
+  "world_location_gltf": [
+   -15.89,
+   3.5,
+   6.5
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.5,
+    0.24,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_FIN_W_02",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.01,
+   -6.75,
+   0.0
+  ],
+  "world_bbox_max": [
+   -15.77,
+   -6.25,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_NORTH",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   16.2,
+   3.5
+  ],
+  "world_location_gltf": [
+   0.0,
+   3.5,
+   -16.2
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    24.0,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_NORTH",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -12.0,
+   16.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   12.0,
+   16.4,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_SOUTH_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   7.5,
+   -14.2,
+   3.5
+  ],
+  "world_location_gltf": [
+   7.5,
+   3.5,
+   14.2
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    9.0,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_SOUTH_E",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   3.0,
+   -14.4,
+   0.0
+  ],
+  "world_bbox_max": [
+   12.0,
+   -14.0,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_SOUTH_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -7.5,
+   -14.2,
+   3.5
+  ],
+  "world_location_gltf": [
+   -7.5,
+   3.5,
+   14.2
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    9.0,
+    0.4,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_SOUTH_W",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -12.0,
+   -14.4,
+   0.0
+  ],
+  "world_bbox_max": [
+   -3.0,
+   -14.0,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WALL_WEST",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -16.2,
+   1.0,
+   3.5
+  ],
+  "world_location_gltf": [
+   -16.2,
+   3.5,
+   -1.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.4,
+    22.0,
+    7.0
+   ]
+  },
+  "mesh": "COL_WALL_WEST",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -16.4,
+   -10.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   -16.0,
+   12.0,
+   7.0
+  ]
+ },
+ {
+  "name": "COL_WELCOME_TOTEM",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   1.55,
+   -15.7,
+   0.9
+  ],
+  "world_location_gltf": [
+   1.55,
+   0.9,
+   15.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "static",
+   "size_m": [
+    0.7,
+    0.3,
+    1.8
+   ]
+  },
+  "mesh": "COL_WELCOME_TOTEM",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   1.173,
+   -16.012,
+   0.0
+  ],
+  "world_bbox_max": [
+   1.927,
+   -15.388,
+   1.8
+  ]
+ },
+ {
+  "name": "TRG_INFO_KIOSK",
+  "type": "MESH",
+  "parent": null,
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   -2.6,
+   1.1
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.1,
+   2.6
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "trigger",
+   "size_m": [
+    3.2,
+    1.6,
+    2.2
+   ],
+   "target": "INFO_KIOSK",
+   "anchor": "ANCHOR_INTERACT_INFO_KIOSK"
+  },
+  "mesh": "TRG_INFO_KIOSK",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -1.6,
+   -3.4,
+   0.0
+  ],
+  "world_bbox_max": [
+   1.6,
+   -1.8,
+   2.2
+  ]
+ },
+ {
+  "name": "TRG_INTERACT_AI_REVIEW",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_AI_REVIEW",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   0.0,
+   11.2,
+   1.1
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.1,
+   -11.2
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "trigger",
+   "size_m": [
+    3.0,
+    2.0,
+    2.2
+   ],
+   "booth_id": "AI_REVIEW",
+   "anchor": "ANCHOR_INTERACT_AI_REVIEW"
+  },
+  "mesh": "TRG_INTERACT_AI_REVIEW",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -1.5,
+   10.2,
+   0.0
+  ],
+  "world_bbox_max": [
+   1.5,
+   12.2,
+   2.2
+  ]
+ },
+ {
+  "name": "TRG_INTERACT_REQUEST",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_REQUEST",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   -11.2,
+   -0.0,
+   1.1
+  ],
+  "world_location_gltf": [
+   -11.2,
+   1.1,
+   0.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "trigger",
+   "size_m": [
+    3.0,
+    2.0,
+    2.2
+   ],
+   "booth_id": "REQUEST",
+   "anchor": "ANCHOR_INTERACT_REQUEST"
+  },
+  "mesh": "TRG_INTERACT_REQUEST",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -12.2,
+   -1.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   -10.2,
+   1.5,
+   2.2
+  ]
+ },
+ {
+  "name": "TRG_INTERACT_SUPPLY",
+  "type": "MESH",
+  "parent": "COLROOT_BOOTH_SUPPLY",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   11.2,
+   -0.0,
+   1.1
+  ],
+  "world_location_gltf": [
+   11.2,
+   1.1,
+   0.0
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "trigger",
+   "size_m": [
+    3.0,
+    2.0,
+    2.2
+   ],
+   "booth_id": "SUPPLY",
+   "anchor": "ANCHOR_INTERACT_SUPPLY"
+  },
+  "mesh": "TRG_INTERACT_SUPPLY",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   10.2,
+   -1.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   12.2,
+   1.5,
+   2.2
+  ]
+ },
+ {
+  "name": "TRG_TELEOP_A",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.6,
+   1.7,
+   1.1
+  ],
+  "world_location_gltf": [
+   12.6,
+   1.1,
+   -1.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "trigger",
+   "size_m": [
+    1.6,
+    1.8,
+    2.2
+   ],
+   "narmi": 1,
+   "anchor": "ANCHOR_INTERACT_TELEOP_A"
+  },
+  "mesh": "TRG_TELEOP_A",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.7,
+   0.9,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.5,
+   2.5,
+   2.2
+  ]
+ },
+ {
+  "name": "TRG_TELEOP_B",
+  "type": "MESH",
+  "parent": "COLROOT_TELEOP",
+  "collection": "90_COLLISION_PROXIES",
+  "world_location_blender": [
+   12.6,
+   -1.7,
+   1.1
+  ],
+  "world_location_gltf": [
+   12.6,
+   1.1,
+   1.7
+  ],
+  "props": {
+   "collider": "box",
+   "kind": "trigger",
+   "size_m": [
+    1.6,
+    1.8,
+    2.2
+   ],
+   "narmi": 1,
+   "anchor": "ANCHOR_INTERACT_TELEOP_B"
+  },
+  "mesh": "TRG_TELEOP_B",
+  "tris": 12,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   11.7,
+   -2.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.5,
+   -0.9,
+   2.2
+  ]
+ }
+]

@@ -1,0 +1,6106 @@
+[
+ {
+  "name": "ANCHOR_BOOTH_SLOT_FUTURE_NE",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   10.0,
+   8.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -8.0
+  ],
+  "props": {
+   "type": "booth_slot",
+   "footprint_m": [
+    8.0,
+    6.0
+   ],
+   "note": "Instance BOOTH module here; opening faces local -Y"
+  }
+ },
+ {
+  "name": "ANCHOR_BOOTH_SLOT_FUTURE_NW",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   -10.0,
+   8.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -8.0
+  ],
+  "props": {
+   "type": "booth_slot",
+   "footprint_m": [
+    8.0,
+    6.0
+   ],
+   "note": "Instance BOOTH module here; opening faces local -Y"
+  }
+ },
+ {
+  "name": "ANCHOR_INTERACT_AI_REVIEW",
+  "type": "EMPTY",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   0.0,
+   12.3,
+   1.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.0,
+   -12.3
+  ],
+  "props": {
+   "type": "interact",
+   "booth_id": "AI_REVIEW",
+   "max_distance_m": 2.0,
+   "trigger": "TRG_INTERACT_AI_REVIEW"
+  }
+ },
+ {
+  "name": "ANCHOR_INTERACT_INFO_KIOSK",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   0.0,
+   -1.45,
+   1.1
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.1,
+   1.45
+  ],
+  "props": {
+   "type": "interact",
+   "target": "INFO_KIOSK",
+   "max_distance_m": 2.0,
+   "screen": "SCREEN_KIOSK_S"
+  }
+ },
+ {
+  "name": "ANCHOR_INTERACT_REQUEST",
+  "type": "EMPTY",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   -12.45,
+   -0.0,
+   0.8
+  ],
+  "world_location_gltf": [
+   -12.45,
+   0.8,
+   0.0
+  ],
+  "props": {
+   "type": "interact",
+   "booth_id": "REQUEST",
+   "max_distance_m": 2.0,
+   "trigger": "TRG_INTERACT_REQUEST"
+  }
+ },
+ {
+  "name": "ANCHOR_INTERACT_SUPPLY",
+  "type": "EMPTY",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   12.2,
+   -0.0,
+   0.95
+  ],
+  "world_location_gltf": [
+   12.2,
+   0.95,
+   0.0
+  ],
+  "props": {
+   "type": "interact",
+   "booth_id": "SUPPLY",
+   "max_distance_m": 2.0,
+   "trigger": "TRG_INTERACT_SUPPLY"
+  }
+ },
+ {
+  "name": "ANCHOR_INTERACT_TELEOP_A",
+  "type": "EMPTY",
+  "parent": "TELEOP_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   13.85,
+   1.7,
+   1.15
+  ],
+  "world_location_gltf": [
+   13.85,
+   1.15,
+   -1.7
+  ],
+  "props": {
+   "narmi": 1,
+   "target_robot": "NARMI_WAREHOUSE",
+   "robot_scene": "warehouse",
+   "robot_home_anchor": "ANCHOR_NARMI_HOME_WAREHOUSE",
+   "view_mode": "third_person",
+   "vr": true,
+   "display_mode": "fullscreen",
+   "note": "Put on the VR headset -> control 나르미 remotely; camera = robot CAM3P_ANCHOR",
+   "type": "interact",
+   "max_distance_m": 2.0,
+   "trigger": "TRG_TELEOP_A"
+  }
+ },
+ {
+  "name": "ANCHOR_INTERACT_TELEOP_B",
+  "type": "EMPTY",
+  "parent": "TELEOP_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   13.85,
+   -1.7,
+   1.15
+  ],
+  "world_location_gltf": [
+   13.85,
+   1.15,
+   1.7
+  ],
+  "props": {
+   "narmi": 1,
+   "target_robot": "NARMI_BASE",
+   "robot_scene": "hall",
+   "robot_home_anchor": "ANCHOR_NARMI_HOME_BASE",
+   "view_mode": "third_person",
+   "vr": true,
+   "display_mode": "fullscreen",
+   "note": "Put on the VR headset -> control 나르미 remotely; camera = robot CAM3P_ANCHOR",
+   "type": "interact",
+   "max_distance_m": 2.0,
+   "trigger": "TRG_TELEOP_B"
+  }
+ },
+ {
+  "name": "ANCHOR_LABEL_AI_REVIEW",
+  "type": "EMPTY",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   0.0,
+   9.5,
+   3.63
+  ],
+  "world_location_gltf": [
+   0.0,
+   3.63,
+   -9.5
+  ],
+  "props": {
+   "type": "ui_label",
+   "booth_id": "AI_REVIEW",
+   "title_ko": "AI 조달 관제실",
+   "plate": "LABEL_PLATE_AI_REVIEW"
+  }
+ },
+ {
+  "name": "ANCHOR_LABEL_REQUEST",
+  "type": "EMPTY",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   -9.5,
+   0.0,
+   3.63
+  ],
+  "world_location_gltf": [
+   -9.5,
+   3.63,
+   -0.0
+  ],
+  "props": {
+   "type": "ui_label",
+   "booth_id": "REQUEST",
+   "title_ko": "홀로 협상실",
+   "plate": "LABEL_PLATE_REQUEST"
+  }
+ },
+ {
+  "name": "ANCHOR_LABEL_SUPPLY",
+  "type": "EMPTY",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   9.5,
+   0.0,
+   3.63
+  ],
+  "world_location_gltf": [
+   9.5,
+   3.63,
+   -0.0
+  ],
+  "props": {
+   "type": "ui_label",
+   "booth_id": "SUPPLY",
+   "title_ko": "원격 로봇 작전실",
+   "plate": "LABEL_PLATE_SUPPLY"
+  }
+ },
+ {
+  "name": "ANCHOR_NARMI_HOME_BASE",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   3.2,
+   -6.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   3.2,
+   0.0,
+   6.0
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "robot_home",
+   "unit": "BASE",
+   "robot_asset": "exports/narmi_robot.glb",
+   "robot_root": "NARMI_ROOT",
+   "teleop_station": "ANCHOR_TELEOP_STAND_B"
+  }
+ },
+ {
+  "name": "ANCHOR_NARMI_WAYPOINT_01",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   4.2424,
+   -5.0559,
+   0.0
+  ],
+  "world_location_gltf": [
+   4.2424,
+   0.0,
+   5.0559
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "robot_waypoint",
+   "unit": "BASE",
+   "order": 1,
+   "next": "ANCHOR_NARMI_WAYPOINT_02",
+   "dwell_s": 3.0
+  }
+ },
+ {
+  "name": "ANCHOR_NARMI_WAYPOINT_02",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   6.4997,
+   1.1461,
+   0.0
+  ],
+  "world_location_gltf": [
+   6.4997,
+   0.0,
+   -1.1461
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "robot_waypoint",
+   "unit": "BASE",
+   "order": 2,
+   "next": "ANCHOR_NARMI_WAYPOINT_03",
+   "dwell_s": 3.0
+  }
+ },
+ {
+  "name": "ANCHOR_NARMI_WAYPOINT_03",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   2.2573,
+   6.202,
+   0.0
+  ],
+  "world_location_gltf": [
+   2.2573,
+   0.0,
+   -6.202
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "robot_waypoint",
+   "unit": "BASE",
+   "order": 3,
+   "next": "ANCHOR_NARMI_WAYPOINT_04",
+   "dwell_s": 3.0
+  }
+ },
+ {
+  "name": "ANCHOR_NARMI_WAYPOINT_04",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   -4.2424,
+   5.0559,
+   0.0
+  ],
+  "world_location_gltf": [
+   -4.2424,
+   0.0,
+   -5.0559
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "robot_waypoint",
+   "unit": "BASE",
+   "order": 4,
+   "next": "ANCHOR_NARMI_WAYPOINT_05",
+   "dwell_s": 3.0
+  }
+ },
+ {
+  "name": "ANCHOR_NARMI_WAYPOINT_05",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   -6.4997,
+   -1.1461,
+   0.0
+  ],
+  "world_location_gltf": [
+   -6.4997,
+   0.0,
+   1.1461
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "robot_waypoint",
+   "unit": "BASE",
+   "order": 5,
+   "next": "ANCHOR_NARMI_WAYPOINT_06",
+   "dwell_s": 3.0
+  }
+ },
+ {
+  "name": "ANCHOR_NARMI_WAYPOINT_06",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   -2.2573,
+   -6.202,
+   0.0
+  ],
+  "world_location_gltf": [
+   -2.2573,
+   0.0,
+   6.202
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "robot_waypoint",
+   "unit": "BASE",
+   "order": 6,
+   "next": "ANCHOR_NARMI_WAYPOINT_01",
+   "dwell_s": 3.0
+  }
+ },
+ {
+  "name": "ANCHOR_STAND_AI_REVIEW",
+  "type": "EMPTY",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   0.0,
+   11.25,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -11.25
+  ],
+  "props": {
+   "type": "stand",
+   "booth_id": "AI_REVIEW"
+  }
+ },
+ {
+  "name": "ANCHOR_STAND_INFO_KIOSK",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   0.0,
+   -2.75,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   2.75
+  ],
+  "props": {
+   "type": "stand",
+   "target": "INFO_KIOSK"
+  }
+ },
+ {
+  "name": "ANCHOR_STAND_REQUEST",
+  "type": "EMPTY",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   -11.55,
+   -0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -11.55,
+   0.0,
+   0.0
+  ],
+  "props": {
+   "type": "stand",
+   "booth_id": "REQUEST"
+  }
+ },
+ {
+  "name": "ANCHOR_STAND_SUPPLY",
+  "type": "EMPTY",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   11.45,
+   -0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   11.45,
+   0.0,
+   0.0
+  ],
+  "props": {
+   "type": "stand",
+   "booth_id": "SUPPLY"
+  }
+ },
+ {
+  "name": "ANCHOR_TELEOP_STAND_A",
+  "type": "EMPTY",
+  "parent": "TELEOP_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   12.6,
+   1.7,
+   0.05
+  ],
+  "world_location_gltf": [
+   12.6,
+   0.05,
+   -1.7
+  ],
+  "props": {
+   "narmi": 1,
+   "target_robot": "NARMI_WAREHOUSE",
+   "robot_scene": "warehouse",
+   "robot_home_anchor": "ANCHOR_NARMI_HOME_WAREHOUSE",
+   "view_mode": "third_person",
+   "vr": true,
+   "display_mode": "fullscreen",
+   "note": "Put on the VR headset -> control 나르미 remotely; camera = robot CAM3P_ANCHOR",
+   "type": "stand"
+  }
+ },
+ {
+  "name": "ANCHOR_TELEOP_STAND_B",
+  "type": "EMPTY",
+  "parent": "TELEOP_ROOT",
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   12.6,
+   -1.7,
+   0.05
+  ],
+  "world_location_gltf": [
+   12.6,
+   0.05,
+   1.7
+  ],
+  "props": {
+   "narmi": 1,
+   "target_robot": "NARMI_BASE",
+   "robot_scene": "hall",
+   "robot_home_anchor": "ANCHOR_NARMI_HOME_BASE",
+   "view_mode": "third_person",
+   "vr": true,
+   "display_mode": "fullscreen",
+   "note": "Put on the VR headset -> control 나르미 remotely; camera = robot CAM3P_ANCHOR",
+   "type": "stand"
+  }
+ },
+ {
+  "name": "BENCH_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   7.0,
+   -8.5,
+   0.0
+  ],
+  "world_location_gltf": [
+   7.0,
+   0.0,
+   8.5
+  ],
+  "props": {
+   "module": "MOD_BENCH"
+  },
+  "mesh": "MOD_BENCH",
+  "tris": 228,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   6.74,
+   -9.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   7.26,
+   -7.5,
+   0.47
+  ]
+ },
+ {
+  "name": "BENCH_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   -7.0,
+   -8.5,
+   0.0
+  ],
+  "world_location_gltf": [
+   -7.0,
+   0.0,
+   8.5
+  ],
+  "props": {
+   "module": "MOD_BENCH"
+  },
+  "mesh": "MOD_BENCH",
+  "tris": 228,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   -7.26,
+   -9.5,
+   0.0
+  ],
+  "world_bbox_max": [
+   -6.74,
+   -7.5,
+   0.47
+  ]
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_ACCENT",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   10.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -10.0
+  ],
+  "props": {
+   "booth_id": "AI_REVIEW",
+   "accent": "CYAN"
+  },
+  "mesh": "BOOTH_AI_REVIEW_ACCENT",
+  "tris": 812,
+  "materials": [
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   -3.775,
+   9.476,
+   0.0
+  ],
+  "world_bbox_max": [
+   3.775,
+   11.65,
+   3.82
+  ]
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_ACCENT_OUTER",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   10.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -10.0
+  ],
+  "props": {
+   "improve": 1,
+   "booth_id": "AI_REVIEW"
+  },
+  "mesh": "BOOTH_AI_REVIEW_ACCENT_OUTER",
+  "tris": 48,
+  "materials": [
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   -4.037,
+   10.62,
+   0.12
+  ],
+  "world_bbox_max": [
+   4.037,
+   15.2,
+   3.2
+  ]
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_CONSOLE",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   10.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -10.0
+  ],
+  "props": {
+   "booth_id": "AI_REVIEW",
+   "type": "console",
+   "desk_top_m": 0.95,
+   "note": "standing console, curved around ANCHOR_STAND_AI_REVIEW"
+  },
+  "mesh": "BOOTH_AI_REVIEW_CONSOLE",
+  "tris": 3644,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Panel_WhiteGloss",
+   "M_Emit_Cyan",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -1.788,
+   11.535,
+   0.0
+  ],
+  "world_bbox_max": [
+   1.788,
+   12.95,
+   0.965
+  ]
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_CROWN",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   10.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -10.0
+  ],
+  "props": {
+   "booth_id": "AI_REVIEW",
+   "motif": "review arch"
+  },
+  "mesh": "BOOTH_AI_REVIEW_CROWN",
+  "tris": 824,
+  "materials": [
+   "M_Aluminum_Satin",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   -3.4,
+   10.15,
+   3.85
+  ],
+  "world_bbox_max": [
+   3.4,
+   10.45,
+   5.75
+  ]
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_MONITOR_A",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -1.0289,
+   12.4254,
+   1.33
+  ],
+  "world_location_gltf": [
+   -1.0289,
+   1.33,
+   -12.4254
+  ],
+  "props": {
+   "module": "MOD_MONITOR_HOUSING",
+   "booth_id": "AI_REVIEW"
+  },
+  "mesh": "MOD_MONITOR_HOUSING",
+  "tris": 24,
+  "materials": [
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -1.08,
+   12.323,
+   0.911
+  ],
+  "world_bbox_max": [
+   -0.924,
+   12.448,
+   1.067
+  ]
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_MONITOR_B",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   12.74,
+   1.33
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.33,
+   -12.74
+  ],
+  "props": {
+   "module": "MOD_MONITOR_HOUSING",
+   "booth_id": "AI_REVIEW"
+  },
+  "mesh": "MOD_MONITOR_HOUSING",
+  "tris": 24,
+  "materials": [
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -0.08,
+   12.653,
+   0.911
+  ],
+  "world_bbox_max": [
+   0.08,
+   12.719,
+   1.067
+  ]
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_MONITOR_C",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   1.0289,
+   12.4254,
+   1.33
+  ],
+  "world_location_gltf": [
+   1.0289,
+   1.33,
+   -12.4254
+  ],
+  "props": {
+   "module": "MOD_MONITOR_HOUSING",
+   "booth_id": "AI_REVIEW"
+  },
+  "mesh": "MOD_MONITOR_HOUSING",
+  "tris": 24,
+  "materials": [
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   0.924,
+   12.323,
+   0.911
+  ],
+  "world_bbox_max": [
+   1.08,
+   12.448,
+   1.067
+  ]
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_ROOT",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   10.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -10.0
+  ],
+  "props": {
+   "type": "booth_root",
+   "booth_id": "AI_REVIEW",
+   "title_ko": "AI 조달 관제실",
+   "accent": "CYAN",
+   "footprint_m": [
+    8.0,
+    6.0
+   ]
+  }
+ },
+ {
+  "name": "BOOTH_AI_REVIEW_SHELL",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   10.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -10.0
+  ],
+  "props": {
+   "module": "MOD_BOOTH_SHELL",
+   "booth_id": "AI_REVIEW"
+  },
+  "mesh": "MOD_BOOTH_SHELL",
+  "tris": 404,
+  "materials": [
+   "M_Floor_Booth",
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin",
+   "M_Panel_Mist",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -4.15,
+   9.55,
+   0.0
+  ],
+  "world_bbox_max": [
+   4.15,
+   16.0,
+   3.95
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_ACCENT",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "REQUEST",
+   "accent": "AMBER"
+  },
+  "mesh": "BOOTH_REQUEST_ACCENT",
+  "tris": 744,
+  "materials": [
+   "M_Emit_Amber"
+  ],
+  "world_bbox_min": [
+   -11.95,
+   -3.775,
+   0.0
+  ],
+  "world_bbox_max": [
+   -9.515,
+   3.775,
+   3.85
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_ACCENT_OUTER",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "improve": 1,
+   "booth_id": "REQUEST"
+  },
+  "mesh": "BOOTH_REQUEST_ACCENT_OUTER",
+  "tris": 48,
+  "materials": [
+   "M_Emit_Amber"
+  ],
+  "world_bbox_min": [
+   -15.2,
+   -4.037,
+   0.12
+  ],
+  "world_bbox_max": [
+   -10.62,
+   4.037,
+   3.2
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_CHAIR_1",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -14.05,
+   -2.15,
+   0.0
+  ],
+  "world_location_gltf": [
+   -14.05,
+   0.0,
+   2.15
+  ],
+  "props": {
+   "module": "MOD_MEETING_CHAIR",
+   "booth_id": "REQUEST"
+  },
+  "mesh": "MOD_MEETING_CHAIR",
+  "tris": 352,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Aluminum_Satin",
+   "M_Panel_Mist"
+  ],
+  "world_bbox_min": [
+   -14.29,
+   -2.4,
+   0.0
+  ],
+  "world_bbox_max": [
+   -13.81,
+   -1.91,
+   0.95
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_CHAIR_2",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -14.05,
+   2.15,
+   0.0
+  ],
+  "world_location_gltf": [
+   -14.05,
+   0.0,
+   -2.15
+  ],
+  "props": {
+   "module": "MOD_MEETING_CHAIR",
+   "booth_id": "REQUEST"
+  },
+  "mesh": "MOD_MEETING_CHAIR",
+  "tris": 352,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Aluminum_Satin",
+   "M_Panel_Mist"
+  ],
+  "world_bbox_min": [
+   -14.29,
+   1.91,
+   0.0
+  ],
+  "world_bbox_max": [
+   -13.81,
+   2.4,
+   0.95
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_CROWN",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "REQUEST",
+   "motif": "fanned document sheets"
+  },
+  "mesh": "BOOTH_REQUEST_CROWN",
+  "tris": 132,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Accent_Amber",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -11.15,
+   -2.0,
+   3.85
+  ],
+  "world_bbox_max": [
+   -10.05,
+   2.0,
+   4.91
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_NAVY_PANELS",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "REQUEST",
+   "note": "협상실 짙은 남색 벽 패널"
+  },
+  "mesh": "BOOTH_REQUEST_NAVY_PANELS",
+  "tris": 48,
+  "materials": [
+   "M_Panel_Navy"
+  ],
+  "world_bbox_min": [
+   -15.82,
+   -3.775,
+   0.0
+  ],
+  "world_bbox_max": [
+   -10.35,
+   3.775,
+   3.28
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_NEGO_CONSOLE",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "REQUEST",
+   "type": "console",
+   "note": "협상 조작대 (플레이어 쪽으로 기울어짐)"
+  },
+  "mesh": "BOOTH_REQUEST_NEGO_CONSOLE",
+  "tris": 144,
+  "materials": [
+   "M_Panel_Mist",
+   "M_Trim_Graphite",
+   "M_Panel_WhiteGloss",
+   "M_Emit_Amber"
+  ],
+  "world_bbox_min": [
+   -12.642,
+   -0.68,
+   0.0
+  ],
+  "world_bbox_max": [
+   -12.064,
+   0.68,
+   1.002
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_NEGO_TABLE",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "REQUEST",
+   "type": "table",
+   "anchor_holo": true,
+   "note": "홀로그램 원탁"
+  },
+  "mesh": "BOOTH_REQUEST_NEGO_TABLE",
+  "tris": 756,
+  "materials": [
+   "M_Aluminum_Satin",
+   "M_Panel_Mist",
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -14.6,
+   -0.55,
+   0.0
+  ],
+  "world_bbox_max": [
+   -13.5,
+   0.55,
+   0.724
+  ]
+ },
+ {
+  "name": "BOOTH_REQUEST_ROOT",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "type": "booth_root",
+   "booth_id": "REQUEST",
+   "title_ko": "홀로 협상실",
+   "accent": "AMBER",
+   "footprint_m": [
+    8.0,
+    6.0
+   ]
+  }
+ },
+ {
+  "name": "BOOTH_REQUEST_SHELL",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "module": "MOD_BOOTH_SHELL",
+   "booth_id": "REQUEST"
+  },
+  "mesh": "MOD_BOOTH_SHELL",
+  "tris": 404,
+  "materials": [
+   "M_Floor_Booth",
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin",
+   "M_Panel_Mist",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   -4.15,
+   0.0
+  ],
+  "world_bbox_max": [
+   -9.55,
+   4.15,
+   3.95
+  ]
+ },
+ {
+  "name": "BOOTH_SUPPLY_ACCENT",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "SUPPLY",
+   "accent": "GREEN"
+  },
+  "mesh": "BOOTH_SUPPLY_ACCENT",
+  "tris": 416,
+  "materials": [
+   "M_Emit_Green"
+  ],
+  "world_bbox_min": [
+   9.512,
+   -3.775,
+   0.0
+  ],
+  "world_bbox_max": [
+   11.85,
+   3.775,
+   3.79
+  ]
+ },
+ {
+  "name": "BOOTH_SUPPLY_ACCENT_OUTER",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "improve": 1,
+   "booth_id": "SUPPLY"
+  },
+  "mesh": "BOOTH_SUPPLY_ACCENT_OUTER",
+  "tris": 48,
+  "materials": [
+   "M_Emit_Green"
+  ],
+  "world_bbox_min": [
+   10.62,
+   -4.037,
+   0.12
+  ],
+  "world_bbox_max": [
+   15.2,
+   4.037,
+   3.2
+  ]
+ },
+ {
+  "name": "BOOTH_SUPPLY_CROWN",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "SUPPLY",
+   "motif": "stepped stockpile"
+  },
+  "mesh": "BOOTH_SUPPLY_CROWN",
+  "tris": 72,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Accent_Green"
+  ],
+  "world_bbox_min": [
+   10.13,
+   -2.4,
+   3.85
+  ],
+  "world_bbox_max": [
+   11.55,
+   2.4,
+   4.75
+  ]
+ },
+ {
+  "name": "BOOTH_SUPPLY_ROOT",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "type": "booth_root",
+   "booth_id": "SUPPLY",
+   "title_ko": "원격 로봇 작전실",
+   "accent": "GREEN",
+   "footprint_m": [
+    8.0,
+    6.0
+   ]
+  }
+ },
+ {
+  "name": "BOOTH_SUPPLY_SHELL",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "module": "MOD_BOOTH_SHELL",
+   "booth_id": "SUPPLY"
+  },
+  "mesh": "MOD_BOOTH_SHELL",
+  "tris": 404,
+  "materials": [
+   "M_Floor_Booth",
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin",
+   "M_Panel_Mist",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   9.55,
+   -4.15,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.0,
+   4.15,
+   3.95
+  ]
+ },
+ {
+  "name": "BTN_AI_REVIEW_APPROVE",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.9358,
+   12.0978,
+   0.965
+  ],
+  "world_location_gltf": [
+   0.9358,
+   0.965,
+   -12.0978
+  ],
+  "props": {
+   "type": "button",
+   "booth_id": "AI_REVIEW",
+   "clickable": true,
+   "role": "human final approval (승인)",
+   "radius_m": 0.088
+  },
+  "mesh": "MOD_BUTTON_PAD",
+  "tris": 124,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   0.848,
+   12.01,
+   0.965
+  ],
+  "world_bbox_max": [
+   1.024,
+   12.186,
+   0.977
+  ]
+ },
+ {
+  "name": "BTN_AI_REVIEW_RETURN",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -0.9358,
+   12.0978,
+   0.965
+  ],
+  "world_location_gltf": [
+   -0.9358,
+   0.965,
+   -12.0978
+  ],
+  "props": {
+   "type": "button",
+   "booth_id": "AI_REVIEW",
+   "clickable": true,
+   "role": "return for re-review (반려/보류)",
+   "radius_m": 0.088
+  },
+  "mesh": "MOD_BUTTON_PAD",
+  "tris": 124,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -1.024,
+   12.01,
+   0.965
+  ],
+  "world_bbox_max": [
+   -0.848,
+   12.186,
+   0.977
+  ]
+ },
+ {
+  "name": "CEILING_COFFER",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "ceiling": 1
+  },
+  "mesh": "CEILING_COFFER",
+  "tris": 5804,
+  "materials": [
+   "M_Ceiling_White",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -6.25,
+   -6.25,
+   6.86
+  ],
+  "world_bbox_max": [
+   6.25,
+   6.25,
+   9.15
+  ]
+ },
+ {
+  "name": "CEILING_COFFER_LIGHT",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "ceiling": 1
+  },
+  "mesh": "CEILING_COFFER_LIGHT",
+  "tris": 956,
+  "materials": [
+   "M_Emit_Cyan",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -5.55,
+   -5.55,
+   6.87
+  ],
+  "world_bbox_max": [
+   5.55,
+   5.55,
+   9.04
+  ]
+ },
+ {
+  "name": "CEILING_LIGHT_STRIPS",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "ceiling": 1
+  },
+  "mesh": "CEILING_LIGHT_STRIPS",
+  "tris": 192,
+  "materials": [
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -14.7,
+   -12.832,
+   6.965
+  ],
+  "world_bbox_max": [
+   14.7,
+   14.7,
+   7.0
+  ]
+ },
+ {
+  "name": "CEILING_MAIN",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "ceiling": 1
+  },
+  "mesh": "CEILING_MAIN",
+  "tris": 1024,
+  "materials": [
+   "M_Ceiling_White"
+  ],
+  "world_bbox_min": [
+   -16.6,
+   -14.6,
+   7.0
+  ],
+  "world_bbox_max": [
+   16.6,
+   16.6,
+   7.25
+  ]
+ },
+ {
+  "name": "EXTERIOR_BACKDROP",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "note": "emissive card seen through the entry glass; replace with skybox if desired"
+  },
+  "mesh": "EXTERIOR_BACKDROP",
+  "tris": 2,
+  "materials": [
+   "M_Exterior_Backdrop"
+  ],
+  "world_bbox_min": [
+   -2.5,
+   -19.8,
+   -0.5
+  ],
+  "world_bbox_max": [
+   2.5,
+   -19.8,
+   3.5
+  ]
+ },
+ {
+  "name": "FLOOR_GUIDE_AI_REVIEW",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "AI_REVIEW"
+  },
+  "mesh": "FLOOR_GUIDE_AI_REVIEW",
+  "tris": 72,
+  "materials": [
+   "M_Aluminum_Satin",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   -0.63,
+   4.81,
+   0.0
+  ],
+  "world_bbox_max": [
+   0.63,
+   9.8,
+   0.007
+  ]
+ },
+ {
+  "name": "FLOOR_GUIDE_MAIN",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "FLOOR_GUIDE_MAIN",
+  "tris": 692,
+  "materials": [
+   "M_Aluminum_Satin",
+   "M_Emit_Cyan",
+   "M_Floor_WarmWhite"
+  ],
+  "world_bbox_min": [
+   -0.93,
+   -18.82,
+   0.0
+  ],
+  "world_bbox_max": [
+   0.93,
+   -4.674,
+   0.008
+  ]
+ },
+ {
+  "name": "FLOOR_GUIDE_REQUEST",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "REQUEST"
+  },
+  "mesh": "FLOOR_GUIDE_REQUEST",
+  "tris": 72,
+  "materials": [
+   "M_Aluminum_Satin",
+   "M_Emit_Amber"
+  ],
+  "world_bbox_min": [
+   -9.8,
+   -0.63,
+   0.0
+  ],
+  "world_bbox_max": [
+   -4.81,
+   0.63,
+   0.007
+  ]
+ },
+ {
+  "name": "FLOOR_GUIDE_SUPPLY",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "booth_id": "SUPPLY"
+  },
+  "mesh": "FLOOR_GUIDE_SUPPLY",
+  "tris": 72,
+  "materials": [
+   "M_Aluminum_Satin",
+   "M_Emit_Green"
+  ],
+  "world_bbox_min": [
+   4.81,
+   -0.63,
+   0.0
+  ],
+  "world_bbox_max": [
+   9.8,
+   0.63,
+   0.007
+  ]
+ },
+ {
+  "name": "FLOOR_HALL",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "FLOOR_HALL",
+  "tris": 1536,
+  "materials": [
+   "M_Floor_WarmWhite"
+  ],
+  "world_bbox_min": [
+   -16.3,
+   -14.3,
+   -0.2
+  ],
+  "world_bbox_max": [
+   16.3,
+   16.3,
+   0.0
+  ]
+ },
+ {
+  "name": "FLOOR_INLAYS",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "FLOOR_INLAYS",
+  "tris": 3584,
+  "materials": [
+   "M_Floor_Inlay_Grey",
+   "M_Aluminum_Satin",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   -9.0,
+   -9.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   9.0,
+   9.0,
+   0.007
+  ]
+ },
+ {
+  "name": "FLOOR_SEAMS_DIAGONAL",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "improve": 1,
+   "note": "decorative floor seams"
+  },
+  "mesh": "FLOOR_SEAMS_DIAGONAL",
+  "tris": 96,
+  "materials": [
+   "M_Floor_Inlay_Grey"
+  ],
+  "world_bbox_min": [
+   -13.927,
+   -12.744,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.927,
+   13.927,
+   0.004
+  ]
+ },
+ {
+  "name": "FLOOR_VESTIBULE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "FLOOR_VESTIBULE",
+  "tris": 12,
+  "materials": [
+   "M_Floor_Inlay_Grey"
+  ],
+  "world_bbox_min": [
+   -4.3,
+   -19.3,
+   -0.2
+  ],
+  "world_bbox_max": [
+   4.3,
+   -14.3,
+   0.0
+  ]
+ },
+ {
+  "name": "HELPER_AXIS_REF",
+  "type": "MESH",
+  "parent": null,
+  "collection": "99_EXPORT_HELPERS",
+  "world_location_blender": [
+   -20.0,
+   -20.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -20.0,
+   0.0,
+   20.0
+  ],
+  "props": {
+   "helper": "axis_ref",
+   "note": "Red=Blender +X(glTF +X), Green=Blender +Y(glTF -Z), Blue=Blender +Z(glTF +Y). 1 m arms, origin (-20,-20,0) Blender. Hide or delete in game."
+  },
+  "mesh": "HELPER_AXIS_REF",
+  "tris": 48,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Helper_X",
+   "M_Helper_Y",
+   "M_Helper_Z"
+  ],
+  "world_bbox_min": [
+   -20.06,
+   -20.06,
+   -0.06
+  ],
+  "world_bbox_max": [
+   -19.0,
+   -19.0,
+   1.0
+  ]
+ },
+ {
+  "name": "HOLO_FX_AI_REVIEW_AUDIT",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   3.7335,
+   13.3,
+   1.75
+  ],
+  "world_location_gltf": [
+   3.7335,
+   1.75,
+   -13.3
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_AI_REVIEW_AUDIT"
+  },
+  "mesh": "HOLO_FX_SCREEN_AI_REVIEW_AUDIT",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   3.653,
+   12.69,
+   0.8
+  ],
+  "world_bbox_max": [
+   3.793,
+   13.91,
+   2.568
+  ]
+ },
+ {
+  "name": "HOLO_FX_AI_REVIEW_BID_A",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -1.0172,
+   12.408,
+   1.3345
+  ],
+  "world_location_gltf": [
+   -1.0172,
+   1.3345,
+   -12.408
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_AI_REVIEW_BID_A"
+  },
+  "mesh": "HOLO_FX_SCREEN_AI_REVIEW_BID_A",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -1.407,
+   12.097,
+   1.036
+  ],
+  "world_bbox_max": [
+   -0.618,
+   12.695,
+   1.597
+  ]
+ },
+ {
+  "name": "HOLO_FX_AI_REVIEW_BID_B",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   12.719,
+   1.3345
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.3345,
+   -12.719
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_AI_REVIEW_BID_B"
+  },
+  "mesh": "HOLO_FX_SCREEN_AI_REVIEW_BID_B",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -0.436,
+   12.627,
+   1.036
+  ],
+  "world_bbox_max": [
+   0.436,
+   12.771,
+   1.597
+  ]
+ },
+ {
+  "name": "HOLO_FX_AI_REVIEW_BID_C",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   1.0172,
+   12.408,
+   1.3345
+  ],
+  "world_location_gltf": [
+   1.0172,
+   1.3345,
+   -12.408
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_AI_REVIEW_BID_C"
+  },
+  "mesh": "HOLO_FX_SCREEN_AI_REVIEW_BID_C",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   0.618,
+   12.097,
+   1.036
+  ],
+  "world_bbox_max": [
+   1.407,
+   12.695,
+   1.597
+  ]
+ },
+ {
+  "name": "HOLO_FX_AI_REVIEW_CRITERIA",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -3.7335,
+   13.3,
+   1.75
+  ],
+  "world_location_gltf": [
+   -3.7335,
+   1.75,
+   -13.3
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_AI_REVIEW_CRITERIA"
+  },
+  "mesh": "HOLO_FX_SCREEN_AI_REVIEW_CRITERIA",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -3.793,
+   12.69,
+   0.8
+  ],
+  "world_bbox_max": [
+   -3.653,
+   13.91,
+   2.568
+  ]
+ },
+ {
+  "name": "HOLO_FX_AI_REVIEW_DESK",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   12.42,
+   0.958
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.958,
+   -12.42
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_AI_REVIEW_DESK"
+  },
+  "mesh": "HOLO_FX_SCREEN_AI_REVIEW_DESK",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -0.61,
+   12.13,
+   0.898
+  ],
+  "world_bbox_max": [
+   0.61,
+   12.576,
+   1.038
+  ]
+ },
+ {
+  "name": "HOLO_FX_AI_REVIEW_MAIN",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   15.5134,
+   2.45
+  ],
+  "world_location_gltf": [
+   0.0,
+   2.45,
+   -15.5134
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_AI_REVIEW_MAIN"
+  },
+  "mesh": "HOLO_FX_SCREEN_AI_REVIEW_MAIN",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -1.86,
+   15.433,
+   1.3
+  ],
+  "world_bbox_max": [
+   1.86,
+   15.573,
+   3.468
+  ]
+ },
+ {
+  "name": "HOLO_FX_BTN_AI_REVIEW_APPROVE",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.9358,
+   12.0978,
+   0.965
+  ],
+  "world_location_gltf": [
+   0.9358,
+   0.965,
+   -12.0978
+  ],
+  "props": {
+   "holo": 1,
+   "for_button": "BTN_AI_REVIEW_APPROVE"
+  },
+  "mesh": "HOLO_FX_BTN_AI_REVIEW_APPROVE",
+  "tris": 768,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   0.856,
+   12.018,
+   1.001
+  ],
+  "world_bbox_max": [
+   1.016,
+   12.178,
+   1.033
+  ]
+ },
+ {
+  "name": "HOLO_FX_BTN_AI_REVIEW_RETURN",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -0.9358,
+   12.0978,
+   0.965
+  ],
+  "world_location_gltf": [
+   -0.9358,
+   0.965,
+   -12.0978
+  ],
+  "props": {
+   "holo": 1,
+   "for_button": "BTN_AI_REVIEW_RETURN"
+  },
+  "mesh": "HOLO_FX_BTN_AI_REVIEW_RETURN",
+  "tris": 768,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -1.016,
+   12.018,
+   1.001
+  ],
+  "world_bbox_max": [
+   -0.856,
+   12.178,
+   1.033
+  ]
+ },
+ {
+  "name": "HOLO_FX_EXHIBIT_NE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   15.9265,
+   8.0,
+   2.65
+  ],
+  "world_location_gltf": [
+   15.9265,
+   2.65,
+   -8.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_EXHIBIT_NE"
+  },
+  "mesh": "HOLO_FX_SCREEN_EXHIBIT_NE",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   15.918,
+   4.482,
+   1.032
+  ],
+  "world_bbox_max": [
+   15.924,
+   11.518,
+   4.268
+  ]
+ },
+ {
+  "name": "HOLO_FX_EXHIBIT_NW",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -15.9265,
+   8.0,
+   2.15
+  ],
+  "world_location_gltf": [
+   -15.9265,
+   2.15,
+   -8.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_EXHIBIT_NW"
+  },
+  "mesh": "HOLO_FX_SCREEN_EXHIBIT_NW",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -15.924,
+   5.682,
+   1.132
+  ],
+  "world_bbox_max": [
+   -15.918,
+   10.318,
+   3.168
+  ]
+ },
+ {
+  "name": "HOLO_FX_EXHIBIT_S_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   7.5,
+   -13.9265,
+   1.85
+  ],
+  "world_location_gltf": [
+   7.5,
+   1.85,
+   13.9265
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_EXHIBIT_S_E"
+  },
+  "mesh": "HOLO_FX_SCREEN_EXHIBIT_S_E",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   6.532,
+   -13.924,
+   1.282
+  ],
+  "world_bbox_max": [
+   8.468,
+   -13.918,
+   2.418
+  ]
+ },
+ {
+  "name": "HOLO_FX_EXHIBIT_S_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -7.5,
+   -13.9265,
+   1.85
+  ],
+  "world_location_gltf": [
+   -7.5,
+   1.85,
+   13.9265
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_EXHIBIT_S_W"
+  },
+  "mesh": "HOLO_FX_SCREEN_EXHIBIT_S_W",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -8.468,
+   -13.924,
+   1.282
+  ],
+  "world_bbox_max": [
+   -6.532,
+   -13.918,
+   2.418
+  ]
+ },
+ {
+  "name": "HOLO_FX_KIOSK_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   1.32,
+   -0.002,
+   1.115
+  ],
+  "world_location_gltf": [
+   1.32,
+   1.115,
+   0.002
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_KIOSK_E"
+  },
+  "mesh": "HOLO_FX_SCREEN_KIOSK_E",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   1.135,
+   -0.338,
+   1.031
+  ],
+  "world_bbox_max": [
+   1.511,
+   0.334,
+   1.21
+  ]
+ },
+ {
+  "name": "HOLO_FX_KIOSK_N",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   1.318,
+   1.115
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.115,
+   -1.318
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_KIOSK_N"
+  },
+  "mesh": "HOLO_FX_SCREEN_KIOSK_N",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -0.336,
+   1.133,
+   1.031
+  ],
+  "world_bbox_max": [
+   0.336,
+   1.509,
+   1.21
+  ]
+ },
+ {
+  "name": "HOLO_FX_KIOSK_S",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   -1.322,
+   1.115
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.115,
+   1.322
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_KIOSK_S"
+  },
+  "mesh": "HOLO_FX_SCREEN_KIOSK_S",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -0.336,
+   -1.513,
+   1.031
+  ],
+  "world_bbox_max": [
+   0.336,
+   -1.137,
+   1.21
+  ]
+ },
+ {
+  "name": "HOLO_FX_KIOSK_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   -1.32,
+   -0.002,
+   1.115
+  ],
+  "world_location_gltf": [
+   -1.32,
+   1.115,
+   0.002
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_KIOSK_W"
+  },
+  "mesh": "HOLO_FX_SCREEN_KIOSK_W",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -1.511,
+   -0.338,
+   1.031
+  ],
+  "world_bbox_max": [
+   -1.135,
+   0.334,
+   1.21
+  ]
+ },
+ {
+  "name": "HOLO_FX_LABEL_PLATE_AI_REVIEW",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   9.548,
+   3.63
+  ],
+  "world_location_gltf": [
+   0.0,
+   3.63,
+   -9.548
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "LABEL_PLATE_AI_REVIEW"
+  },
+  "mesh": "HOLO_FX_LABEL_PLATE_AI_REVIEW",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -1.816,
+   9.539,
+   3.404
+  ],
+  "world_bbox_max": [
+   1.816,
+   9.545,
+   3.856
+  ]
+ },
+ {
+  "name": "HOLO_FX_LABEL_PLATE_REQUEST",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -9.548,
+   0.0,
+   3.63
+  ],
+  "world_location_gltf": [
+   -9.548,
+   3.63,
+   -0.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "LABEL_PLATE_REQUEST"
+  },
+  "mesh": "HOLO_FX_LABEL_PLATE_REQUEST",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -9.545,
+   -1.816,
+   3.404
+  ],
+  "world_bbox_max": [
+   -9.539,
+   1.816,
+   3.856
+  ]
+ },
+ {
+  "name": "HOLO_FX_LABEL_PLATE_SUPPLY",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   9.548,
+   0.0,
+   3.63
+  ],
+  "world_location_gltf": [
+   9.548,
+   3.63,
+   -0.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "LABEL_PLATE_SUPPLY"
+  },
+  "mesh": "HOLO_FX_LABEL_PLATE_SUPPLY",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   9.539,
+   -1.816,
+   3.404
+  ],
+  "world_bbox_max": [
+   9.545,
+   1.816,
+   3.856
+  ]
+ },
+ {
+  "name": "HOLO_FX_REQUEST_STATUS",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -13.3,
+   3.7335,
+   1.75
+  ],
+  "world_location_gltf": [
+   -13.3,
+   1.75,
+   -3.7335
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_REQUEST_STATUS"
+  },
+  "mesh": "HOLO_FX_SCREEN_REQUEST_STATUS",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -13.91,
+   3.653,
+   0.8
+  ],
+  "world_bbox_max": [
+   -12.69,
+   3.793,
+   2.568
+  ]
+ },
+ {
+  "name": "HOLO_FX_REQUEST_TABLE",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -12.36,
+   -0.0,
+   0.935
+  ],
+  "world_location_gltf": [
+   -12.36,
+   0.935,
+   0.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_REQUEST_TABLE"
+  },
+  "mesh": "HOLO_FX_SCREEN_REQUEST_TABLE",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -12.568,
+   -0.56,
+   0.786
+  ],
+  "world_bbox_max": [
+   -12.001,
+   0.56,
+   1.0
+  ]
+ },
+ {
+  "name": "HOLO_FX_REQUEST_VIDEOCALL",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -15.5335,
+   -0.0,
+   2.25
+  ],
+  "world_location_gltf": [
+   -15.5335,
+   2.25,
+   0.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_REQUEST_VIDEOCALL"
+  },
+  "mesh": "HOLO_FX_SCREEN_REQUEST_VIDEOCALL",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -15.594,
+   -1.76,
+   1.15
+  ],
+  "world_bbox_max": [
+   -15.454,
+   1.76,
+   3.218
+  ]
+ },
+ {
+  "name": "HOLO_FX_SUPPLY_FLOW_L",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   12.9,
+   3.7335,
+   2.92
+  ],
+  "world_location_gltf": [
+   12.9,
+   2.92,
+   -3.7335
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_SUPPLY_FLOW_L"
+  },
+  "mesh": "HOLO_FX_SCREEN_SUPPLY_FLOW_L",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   11.16,
+   3.653,
+   2.54
+  ],
+  "world_bbox_max": [
+   14.64,
+   3.793,
+   3.166
+  ]
+ },
+ {
+  "name": "HOLO_FX_SUPPLY_FLOW_R",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   12.9,
+   -3.7335,
+   2.92
+  ],
+  "world_location_gltf": [
+   12.9,
+   2.92,
+   3.7335
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_SUPPLY_FLOW_R"
+  },
+  "mesh": "HOLO_FX_SCREEN_SUPPLY_FLOW_R",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   11.16,
+   -3.794,
+   2.54
+  ],
+  "world_bbox_max": [
+   14.64,
+   -3.654,
+   3.166
+  ]
+ },
+ {
+  "name": "HOLO_FX_TELEOP_FEED",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   15.5525,
+   -0.0,
+   2.35
+  ],
+  "world_location_gltf": [
+   15.5525,
+   2.35,
+   0.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_TELEOP_FEED"
+  },
+  "mesh": "HOLO_FX_SCREEN_TELEOP_FEED",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   15.473,
+   -1.66,
+   1.3
+  ],
+  "world_bbox_max": [
+   15.613,
+   1.66,
+   3.268
+  ]
+ },
+ {
+  "name": "HOLO_FX_TELEOP_STATUS_A",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   14.3,
+   3.7335,
+   1.9
+  ],
+  "world_location_gltf": [
+   14.3,
+   1.9,
+   -3.7335
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_TELEOP_STATUS_A"
+  },
+  "mesh": "HOLO_FX_SCREEN_TELEOP_STATUS_A",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   13.79,
+   3.653,
+   1.2
+  ],
+  "world_bbox_max": [
+   14.81,
+   3.793,
+   2.468
+  ]
+ },
+ {
+  "name": "HOLO_FX_TELEOP_STATUS_B",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   14.3,
+   -3.7335,
+   1.9
+  ],
+  "world_location_gltf": [
+   14.3,
+   1.9,
+   3.7335
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_TELEOP_STATUS_B"
+  },
+  "mesh": "HOLO_FX_SCREEN_TELEOP_STATUS_B",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   13.79,
+   -3.794,
+   1.2
+  ],
+  "world_bbox_max": [
+   14.81,
+   -3.654,
+   2.468
+  ]
+ },
+ {
+  "name": "HOLO_FX_WALL_CLOCK",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   8.75,
+   15.698,
+   5.8
+  ],
+  "world_location_gltf": [
+   8.75,
+   5.8,
+   -15.698
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_WALL_CLOCK"
+  },
+  "mesh": "HOLO_FX_SCREEN_WALL_CLOCK",
+  "tris": 120,
+  "materials": [
+   "M_Holo_Edge",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   6.94,
+   15.618,
+   5.0
+  ],
+  "world_bbox_max": [
+   10.56,
+   15.758,
+   6.468
+  ]
+ },
+ {
+  "name": "HOLO_FX_WELCOME",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   1.4831,
+   -15.8079,
+   1.24
+  ],
+  "world_location_gltf": [
+   1.4831,
+   1.24,
+   15.8079
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_WELCOME"
+  },
+  "mesh": "HOLO_FX_SCREEN_WELCOME",
+  "tris": 96,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   1.244,
+   -15.961,
+   0.804
+  ],
+  "world_bbox_max": [
+   1.716,
+   -15.665,
+   1.676
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_AI_REVIEW_MAIN",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   15.5134,
+   2.45
+  ],
+  "world_location_gltf": [
+   0.0,
+   2.45,
+   -15.5134
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_AI_REVIEW_MAIN",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_AI_REVIEW_MAIN",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   -1.656,
+   15.453,
+   1.57
+  ],
+  "world_bbox_max": [
+   1.656,
+   15.453,
+   3.33
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_EXHIBIT_NE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   15.9265,
+   8.0,
+   2.65
+  ],
+  "world_location_gltf": [
+   15.9265,
+   2.65,
+   -8.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_EXHIBIT_NE",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_EXHIBIT_NE",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   15.866,
+   4.78,
+   1.242
+  ],
+  "world_bbox_max": [
+   15.867,
+   11.22,
+   4.058
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_EXHIBIT_NW",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -15.9265,
+   8.0,
+   2.15
+  ],
+  "world_location_gltf": [
+   -15.9265,
+   2.15,
+   -8.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_EXHIBIT_NW",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_EXHIBIT_NW",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   -15.867,
+   5.884,
+   1.27
+  ],
+  "world_bbox_max": [
+   -15.866,
+   10.116,
+   3.03
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_EXHIBIT_S_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   7.5,
+   -13.9265,
+   1.85
+  ],
+  "world_location_gltf": [
+   7.5,
+   1.85,
+   13.9265
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_EXHIBIT_S_E",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_EXHIBIT_S_E",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   6.626,
+   -13.867,
+   1.366
+  ],
+  "world_bbox_max": [
+   8.374,
+   -13.866,
+   2.334
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_EXHIBIT_S_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -7.5,
+   -13.9265,
+   1.85
+  ],
+  "world_location_gltf": [
+   -7.5,
+   1.85,
+   13.9265
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_EXHIBIT_S_W",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_EXHIBIT_S_W",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   -8.374,
+   -13.867,
+   1.366
+  ],
+  "world_bbox_max": [
+   -6.626,
+   -13.866,
+   2.334
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_REQUEST_VIDEOCALL",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -15.5335,
+   -0.0,
+   2.25
+  ],
+  "world_location_gltf": [
+   -15.5335,
+   2.25,
+   0.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_REQUEST_VIDEOCALL",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_REQUEST_VIDEOCALL",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   -15.474,
+   -1.564,
+   1.414
+  ],
+  "world_bbox_max": [
+   -15.474,
+   1.564,
+   3.086
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_SUPPLY_FLOW_L",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   12.9,
+   3.7335,
+   2.92
+  ],
+  "world_location_gltf": [
+   12.9,
+   2.92,
+   -3.7335
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_SUPPLY_FLOW_L",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_SUPPLY_FLOW_L",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   11.354,
+   3.673,
+   2.718
+  ],
+  "world_bbox_max": [
+   14.446,
+   3.674,
+   3.122
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_SUPPLY_FLOW_R",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   12.9,
+   -3.7335,
+   2.92
+  ],
+  "world_location_gltf": [
+   12.9,
+   2.92,
+   3.7335
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_SUPPLY_FLOW_R",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_SUPPLY_FLOW_R",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   11.354,
+   -3.674,
+   2.718
+  ],
+  "world_bbox_max": [
+   14.446,
+   -3.674,
+   3.122
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_TELEOP_FEED",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   15.5525,
+   -0.0,
+   2.35
+  ],
+  "world_location_gltf": [
+   15.5525,
+   2.35,
+   0.0
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_TELEOP_FEED",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_TELEOP_FEED",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   15.493,
+   -1.472,
+   1.558
+  ],
+  "world_bbox_max": [
+   15.493,
+   1.472,
+   3.142
+  ]
+ },
+ {
+  "name": "HOLO_LAYER_WALL_CLOCK",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   8.75,
+   15.698,
+   5.8
+  ],
+  "world_location_gltf": [
+   8.75,
+   5.8,
+   -15.698
+  ],
+  "props": {
+   "holo": 1,
+   "for_screen": "SCREEN_WALL_CLOCK",
+   "note": "decorative depth layer, alpha blend"
+  },
+  "mesh": "HOLO_LAYER_WALL_CLOCK",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Layer"
+  ],
+  "world_bbox_min": [
+   7.14,
+   15.638,
+   5.228
+  ],
+  "world_bbox_max": [
+   10.36,
+   15.638,
+   6.372
+  ]
+ },
+ {
+  "name": "HOLO_MASCOT",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "holo": 1,
+   "type": "hologram",
+   "billboard": "y_axis",
+   "texture": "textures/holo_mascot.png",
+   "note": "PLACEHOLDER character. Replace with official mascot via scripts/make_holo_mascot.py",
+   "width_m": 0.85,
+   "height_m": 1.06
+  },
+  "mesh": "HOLO_MASCOT",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Mascot"
+  ],
+  "world_bbox_min": [
+   -0.425,
+   0.0,
+   1.65
+  ],
+  "world_bbox_max": [
+   0.425,
+   0.0,
+   2.71
+  ]
+ },
+ {
+  "name": "HOLO_MASCOT_BEAM",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "holo": 1
+  },
+  "mesh": "HOLO_MASCOT_BEAM",
+  "tris": 48,
+  "materials": [
+   "M_Holo_Beam"
+  ],
+  "world_bbox_min": [
+   -0.46,
+   -0.46,
+   1.42
+  ],
+  "world_bbox_max": [
+   0.46,
+   0.46,
+   1.73
+  ]
+ },
+ {
+  "name": "HOLO_MASCOT_EMITTER",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "holo": 1
+  },
+  "mesh": "HOLO_MASCOT_EMITTER",
+  "tris": 764,
+  "materials": [
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -0.184,
+   -0.184,
+   1.406
+  ],
+  "world_bbox_max": [
+   0.184,
+   0.184,
+   1.434
+  ]
+ },
+ {
+  "name": "KIOSK_BALANCE_RING",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "type": "landmark",
+   "meaning": "fairness/transparency/accountability",
+   "sleeves": "top=CYAN(AI_REVIEW), lower-left=AMBER(REQUEST), lower-right=GREEN(SUPPLY)"
+  },
+  "mesh": "KIOSK_BALANCE_RING",
+  "tris": 4236,
+  "materials": [
+   "M_Aluminum_Satin",
+   "M_Emit_Cyan",
+   "M_Accent_Cyan",
+   "M_Accent_Amber",
+   "M_Accent_Green"
+  ],
+  "world_bbox_min": [
+   -1.44,
+   -0.135,
+   1.36
+  ],
+  "world_bbox_max": [
+   1.44,
+   0.135,
+   4.285
+  ]
+ },
+ {
+  "name": "KIOSK_INFO",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "type": "kiosk",
+   "landmark": "info_counter"
+  },
+  "mesh": "KIOSK_INFO",
+  "tris": 2376,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Emit_Cyan",
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -1.78,
+   -1.78,
+   0.0
+  ],
+  "world_bbox_max": [
+   1.78,
+   1.78,
+   1.41
+  ]
+ },
+ {
+  "name": "LABEL_PLATE_AI_REVIEW",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   9.548,
+   3.63
+  ],
+  "world_location_gltf": [
+   0.0,
+   3.63,
+   -9.548
+  ],
+  "props": {
+   "type": "screen",
+   "ui_slot": "booth_title",
+   "booth_id": "AI_REVIEW",
+   "title_ko": "AI 조달 관제실",
+   "width_m": 3.6,
+   "height_m": 0.42,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "holo_display": true
+  },
+  "mesh": "MOD_LABEL_PLATE",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -1.8,
+   9.548,
+   3.42
+  ],
+  "world_bbox_max": [
+   1.8,
+   9.548,
+   3.84
+  ]
+ },
+ {
+  "name": "LABEL_PLATE_REQUEST",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -9.548,
+   0.0,
+   3.63
+  ],
+  "world_location_gltf": [
+   -9.548,
+   3.63,
+   -0.0
+  ],
+  "props": {
+   "type": "screen",
+   "ui_slot": "booth_title",
+   "booth_id": "REQUEST",
+   "title_ko": "홀로 협상실",
+   "width_m": 3.6,
+   "height_m": 0.42,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "holo_display": true
+  },
+  "mesh": "MOD_LABEL_PLATE",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -9.548,
+   -1.8,
+   3.42
+  ],
+  "world_bbox_max": [
+   -9.548,
+   1.8,
+   3.84
+  ]
+ },
+ {
+  "name": "LABEL_PLATE_SUPPLY",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   9.548,
+   0.0,
+   3.63
+  ],
+  "world_location_gltf": [
+   9.548,
+   3.63,
+   -0.0
+  ],
+  "props": {
+   "type": "screen",
+   "ui_slot": "booth_title",
+   "booth_id": "SUPPLY",
+   "title_ko": "원격 로봇 작전실",
+   "width_m": 3.6,
+   "height_m": 0.42,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "holo_display": true
+  },
+  "mesh": "MOD_LABEL_PLATE",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   9.548,
+   -1.8,
+   3.42
+  ],
+  "world_bbox_max": [
+   9.548,
+   1.8,
+   3.84
+  ]
+ },
+ {
+  "name": "MIRROR_DARI",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   -7.5,
+   1.2
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.2,
+   7.5
+  ],
+  "props": {
+   "extras6": 1,
+   "type": "mirror",
+   "style": "hologram",
+   "walk_through": 1,
+   "width_m": 1.6,
+   "height_m": 2.1,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "role": "달이 홀로그램 거울 (정문으로 들어오며 내 모습 확인, 걸어서 통과) — 엔진에서 실시간 반사 셰이더로 교체"
+  },
+  "mesh": "MIRROR_DARI",
+  "tris": 2,
+  "materials": [
+   "M_Screen_Blank"
+  ],
+  "world_bbox_min": [
+   -0.8,
+   -7.5,
+   0.15
+  ],
+  "world_bbox_max": [
+   0.8,
+   -7.5,
+   2.25
+  ]
+ },
+ {
+  "name": "MIRROR_DARI_FRAME",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   -7.5,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   7.5
+  ],
+  "props": {
+   "extras6": 1,
+   "booth_id": "MIRROR",
+   "walk_through": 1,
+   "note": "hologram mirror frame, no collider"
+  },
+  "mesh": "MIRROR_DARI_FRAME",
+  "tris": 60,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   -0.95,
+   -7.68,
+   0.0
+  ],
+  "world_bbox_max": [
+   0.95,
+   -7.32,
+   2.285
+  ]
+ },
+ {
+  "name": "PLANTER_ENTRY_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   4.9,
+   -12.9,
+   0.0
+  ],
+  "world_location_gltf": [
+   4.9,
+   0.0,
+   12.9
+  ],
+  "props": {
+   "module": "MOD_PLANTER"
+  },
+  "mesh": "MOD_PLANTER",
+  "tris": 564,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin",
+   "M_Trim_Graphite",
+   "M_Plant_Green"
+  ],
+  "world_bbox_min": [
+   4.315,
+   -13.485,
+   0.0
+  ],
+  "world_bbox_max": [
+   5.485,
+   -12.315,
+   1.691
+  ]
+ },
+ {
+  "name": "PLANTER_ENTRY_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   -4.9,
+   -12.9,
+   0.0
+  ],
+  "world_location_gltf": [
+   -4.9,
+   0.0,
+   12.9
+  ],
+  "props": {
+   "module": "MOD_PLANTER"
+  },
+  "mesh": "MOD_PLANTER",
+  "tris": 564,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin",
+   "M_Trim_Graphite",
+   "M_Plant_Green"
+  ],
+  "world_bbox_min": [
+   -5.485,
+   -13.485,
+   0.0
+  ],
+  "world_bbox_max": [
+   -4.315,
+   -12.315,
+   1.691
+  ]
+ },
+ {
+  "name": "PLANTER_SE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   12.0,
+   -10.4,
+   0.0
+  ],
+  "world_location_gltf": [
+   12.0,
+   0.0,
+   10.4
+  ],
+  "props": {
+   "module": "MOD_PLANTER"
+  },
+  "mesh": "MOD_PLANTER",
+  "tris": 564,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin",
+   "M_Trim_Graphite",
+   "M_Plant_Green"
+  ],
+  "world_bbox_min": [
+   11.415,
+   -10.985,
+   0.0
+  ],
+  "world_bbox_max": [
+   12.585,
+   -9.815,
+   1.691
+  ]
+ },
+ {
+  "name": "PLANTER_SW",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   -12.0,
+   -10.4,
+   0.0
+  ],
+  "world_location_gltf": [
+   -12.0,
+   0.0,
+   10.4
+  ],
+  "props": {
+   "module": "MOD_PLANTER"
+  },
+  "mesh": "MOD_PLANTER",
+  "tris": 564,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin",
+   "M_Trim_Graphite",
+   "M_Plant_Green"
+  ],
+  "world_bbox_min": [
+   -12.585,
+   -10.985,
+   0.0
+  ],
+  "world_bbox_max": [
+   -11.415,
+   -9.815,
+   1.691
+  ]
+ },
+ {
+  "name": "PLAYER_SPAWN",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "50_INTERACTION_ANCHORS",
+  "world_location_blender": [
+   0.0,
+   -18.2,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   18.2
+  ],
+  "props": {
+   "type": "spawn",
+   "eye_height_m": 1.65,
+   "facing": "Blender +Y / glTF -Z",
+   "capsule_radius_m": 0.35,
+   "capsule_height_m": 1.8
+  }
+ },
+ {
+  "name": "PORTAL_ENTRANCE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "PORTAL_ENTRANCE",
+  "tris": 1460,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Emit_Cyan",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -4.2,
+   -14.42,
+   0.0
+  ],
+  "world_bbox_max": [
+   4.2,
+   -13.58,
+   5.0
+  ]
+ },
+ {
+  "name": "PORTAL_NORTH",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "PORTAL_NORTH",
+  "tris": 1648,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Aluminum_Satin",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   -6.2,
+   15.38,
+   0.0
+  ],
+  "world_bbox_max": [
+   6.2,
+   16.0,
+   6.6
+  ]
+ },
+ {
+  "name": "SCREEN_AI_REVIEW_AUDIT",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   3.7335,
+   13.3,
+   1.75
+  ],
+  "world_location_gltf": [
+   3.7335,
+   1.75,
+   -13.3
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 1.1,
+   "height_m": 1.6,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "AI_REVIEW",
+   "ui_slot": "audit_log",
+   "role": "decision/audit log (투명·책임)",
+   "holo_display": true
+  },
+  "mesh": "SCREEN_AI_REVIEW_AUDIT",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   3.734,
+   12.75,
+   0.95
+  ],
+  "world_bbox_max": [
+   3.734,
+   13.85,
+   2.55
+  ]
+ },
+ {
+  "name": "SCREEN_AI_REVIEW_BID_A",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -1.0172,
+   12.408,
+   1.3345
+  ],
+  "world_location_gltf": [
+   -1.0172,
+   1.3345,
+   -12.408
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 0.84,
+   "height_m": 0.5,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "AI_REVIEW",
+   "ui_slot": "bid_a",
+   "clickable": true,
+   "role": "AI analysis of bid A (comparison view)",
+   "holo_display": true
+  },
+  "mesh": "MOD_SCREEN_BID",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -1.394,
+   12.13,
+   1.09
+  ],
+  "world_bbox_max": [
+   -0.64,
+   12.686,
+   1.579
+  ]
+ },
+ {
+  "name": "SCREEN_AI_REVIEW_BID_B",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   12.719,
+   1.3345
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.3345,
+   -12.719
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 0.84,
+   "height_m": 0.5,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "AI_REVIEW",
+   "ui_slot": "bid_b",
+   "clickable": true,
+   "role": "AI analysis of bid B (comparison view)",
+   "holo_display": true
+  },
+  "mesh": "MOD_SCREEN_BID",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -0.42,
+   12.667,
+   1.09
+  ],
+  "world_bbox_max": [
+   0.42,
+   12.771,
+   1.579
+  ]
+ },
+ {
+  "name": "SCREEN_AI_REVIEW_BID_C",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   1.0172,
+   12.408,
+   1.3345
+  ],
+  "world_location_gltf": [
+   1.0172,
+   1.3345,
+   -12.408
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 0.84,
+   "height_m": 0.5,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "AI_REVIEW",
+   "ui_slot": "bid_c",
+   "clickable": true,
+   "role": "AI analysis of bid C (comparison view)",
+   "holo_display": true
+  },
+  "mesh": "MOD_SCREEN_BID",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   0.64,
+   12.13,
+   1.09
+  ],
+  "world_bbox_max": [
+   1.394,
+   12.686,
+   1.579
+  ]
+ },
+ {
+  "name": "SCREEN_AI_REVIEW_CRITERIA",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -3.7335,
+   13.3,
+   1.75
+  ],
+  "world_location_gltf": [
+   -3.7335,
+   1.75,
+   -13.3
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 1.1,
+   "height_m": 1.6,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "AI_REVIEW",
+   "ui_slot": "criteria",
+   "role": "evaluation criteria & weights (공정)",
+   "holo_display": true
+  },
+  "mesh": "SCREEN_AI_REVIEW_CRITERIA",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -3.734,
+   12.75,
+   0.95
+  ],
+  "world_bbox_max": [
+   -3.734,
+   13.85,
+   2.55
+  ]
+ },
+ {
+  "name": "SCREEN_AI_REVIEW_DESK",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   12.42,
+   0.958
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.958,
+   -12.42
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 1.1,
+   "height_m": 0.28,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "AI_REVIEW",
+   "ui_slot": "desk_summary",
+   "clickable": true,
+   "role": "evaluation summary / criteria weights",
+   "holo_display": true
+  },
+  "mesh": "MOD_SCREEN_DESK",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -0.55,
+   12.28,
+   0.958
+  ],
+  "world_bbox_max": [
+   0.55,
+   12.56,
+   0.958
+  ]
+ },
+ {
+  "name": "SCREEN_AI_REVIEW_MAIN",
+  "type": "MESH",
+  "parent": "BOOTH_AI_REVIEW_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   0.0,
+   15.5134,
+   2.45
+  ],
+  "world_location_gltf": [
+   0.0,
+   2.45,
+   -15.5134
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 3.6,
+   "height_m": 2.0,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "AI_REVIEW",
+   "ui_slot": "main",
+   "holo_display": true
+  },
+  "mesh": "SCREEN_AI_REVIEW_MAIN",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -1.8,
+   15.513,
+   1.45
+  ],
+  "world_bbox_max": [
+   1.8,
+   15.513,
+   3.45
+  ]
+ },
+ {
+  "name": "SCREEN_EXHIBIT_NE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   15.9265,
+   8.0,
+   2.65
+  ],
+  "world_location_gltf": [
+   15.9265,
+   2.65,
+   -8.0
+  ],
+  "props": {
+   "type": "screen",
+   "ui_slot": "work_progress",
+   "width_m": 7.0,
+   "height_m": 3.2,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "clickable": true,
+   "role": "업무 진행 현황판 (날짜별 업무 진행 예시, 움직이는 화면)",
+   "improve": 1,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_EXHIBIT_NE",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   15.927,
+   4.5,
+   1.05
+  ],
+  "world_bbox_max": [
+   15.927,
+   11.5,
+   4.25
+  ]
+ },
+ {
+  "name": "SCREEN_EXHIBIT_NW",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -15.9265,
+   8.0,
+   2.15
+  ],
+  "world_location_gltf": [
+   -15.9265,
+   2.15,
+   -8.0
+  ],
+  "props": {
+   "type": "screen",
+   "ui_slot": "exhibit_nw",
+   "width_m": 4.6,
+   "height_m": 2.0,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "clickable": true,
+   "role": "lobby exhibit content (procurement values / history)",
+   "improve": 1,
+   "removable_for_slot": "ANCHOR_BOOTH_SLOT_FUTURE_NW",
+   "holo_display": true
+  },
+  "mesh": "SCREEN_EXHIBIT_NW",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -15.927,
+   5.7,
+   1.15
+  ],
+  "world_bbox_max": [
+   -15.927,
+   10.3,
+   3.15
+  ]
+ },
+ {
+  "name": "SCREEN_EXHIBIT_S_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   7.5,
+   -13.9265,
+   1.85
+  ],
+  "world_location_gltf": [
+   7.5,
+   1.85,
+   13.9265
+  ],
+  "props": {
+   "type": "screen",
+   "ui_slot": "exhibit_s_e",
+   "width_m": 1.9,
+   "height_m": 1.1,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "clickable": true,
+   "role": "lobby exhibit content (procurement values / history)",
+   "improve": 1,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_EXHIBIT_S_E",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   6.55,
+   -13.927,
+   1.3
+  ],
+  "world_bbox_max": [
+   8.45,
+   -13.927,
+   2.4
+  ]
+ },
+ {
+  "name": "SCREEN_EXHIBIT_S_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -7.5,
+   -13.9265,
+   1.85
+  ],
+  "world_location_gltf": [
+   -7.5,
+   1.85,
+   13.9265
+  ],
+  "props": {
+   "type": "screen",
+   "ui_slot": "exhibit_s_w",
+   "width_m": 1.9,
+   "height_m": 1.1,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "clickable": true,
+   "role": "lobby exhibit content (procurement values / history)",
+   "improve": 1,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_EXHIBIT_S_W",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -8.45,
+   -13.927,
+   1.3
+  ],
+  "world_bbox_max": [
+   -6.55,
+   -13.927,
+   2.4
+  ]
+ },
+ {
+  "name": "SCREEN_KIOSK_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   1.32,
+   -0.002,
+   1.115
+  ],
+  "world_location_gltf": [
+   1.32,
+   1.115,
+   0.002
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 0.64,
+   "height_m": 0.38,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "target": "INFO_KIOSK",
+   "ui_slot": "kiosk_e",
+   "holo_display": true
+  },
+  "mesh": "MOD_SCREEN_KIOSK",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   1.148,
+   -0.322,
+   1.035
+  ],
+  "world_bbox_max": [
+   1.492,
+   0.318,
+   1.195
+  ]
+ },
+ {
+  "name": "SCREEN_KIOSK_N",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   1.318,
+   1.115
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.115,
+   -1.318
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 0.64,
+   "height_m": 0.38,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "target": "INFO_KIOSK",
+   "ui_slot": "kiosk_n",
+   "holo_display": true
+  },
+  "mesh": "MOD_SCREEN_KIOSK",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -0.32,
+   1.146,
+   1.035
+  ],
+  "world_bbox_max": [
+   0.32,
+   1.49,
+   1.195
+  ]
+ },
+ {
+  "name": "SCREEN_KIOSK_S",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   0.0,
+   -1.322,
+   1.115
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.115,
+   1.322
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 0.64,
+   "height_m": 0.38,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "target": "INFO_KIOSK",
+   "ui_slot": "kiosk_s",
+   "holo_display": true
+  },
+  "mesh": "MOD_SCREEN_KIOSK",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -0.32,
+   -1.494,
+   1.035
+  ],
+  "world_bbox_max": [
+   0.32,
+   -1.15,
+   1.195
+  ]
+ },
+ {
+  "name": "SCREEN_KIOSK_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   -1.32,
+   -0.002,
+   1.115
+  ],
+  "world_location_gltf": [
+   -1.32,
+   1.115,
+   0.002
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 0.64,
+   "height_m": 0.38,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "target": "INFO_KIOSK",
+   "ui_slot": "kiosk_w",
+   "holo_display": true
+  },
+  "mesh": "MOD_SCREEN_KIOSK",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -1.492,
+   -0.322,
+   1.035
+  ],
+  "world_bbox_max": [
+   -1.148,
+   0.318,
+   1.195
+  ]
+ },
+ {
+  "name": "SCREEN_REQUEST_STATUS",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -13.3,
+   3.7335,
+   1.75
+  ],
+  "world_location_gltf": [
+   -13.3,
+   1.75,
+   -3.7335
+  ],
+  "props": {
+   "type": "screen",
+   "booth_id": "REQUEST",
+   "ui_slot": "request_status",
+   "width_m": 1.1,
+   "height_m": 1.6,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "role": "request progress / status board (요청 진행 현황)",
+   "improve": 1,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_REQUEST_STATUS",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -13.85,
+   3.733,
+   0.95
+  ],
+  "world_bbox_max": [
+   -12.75,
+   3.733,
+   2.55
+  ]
+ },
+ {
+  "name": "SCREEN_REQUEST_TABLE",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -12.36,
+   -0.0,
+   0.935
+  ],
+  "world_location_gltf": [
+   -12.36,
+   0.935,
+   0.0
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 1.0,
+   "height_m": 0.4,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "REQUEST",
+   "ui_slot": "meeting_console",
+   "clickable": true,
+   "role": "협상 조작대 화면 ([E] 협상 시작)",
+   "holo_display": true
+  },
+  "mesh": "SCREEN_REQUEST_TABLE",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -12.553,
+   -0.5,
+   0.883
+  ],
+  "world_bbox_max": [
+   -12.167,
+   0.5,
+   0.987
+  ]
+ },
+ {
+  "name": "SCREEN_REQUEST_VIDEOCALL",
+  "type": "MESH",
+  "parent": "BOOTH_REQUEST_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   -15.5335,
+   -0.0,
+   2.25
+  ],
+  "world_location_gltf": [
+   -15.5335,
+   2.25,
+   0.0
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 3.4,
+   "height_m": 1.9,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "booth_id": "REQUEST",
+   "ui_slot": "videocall",
+   "role": "협상 대형 화면 (상대 · 가격 / 납품 날짜 / 품질)",
+   "clickable": false,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_REQUEST_VIDEOCALL",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   -15.534,
+   -1.7,
+   1.3
+  ],
+  "world_bbox_max": [
+   -15.534,
+   1.7,
+   3.2
+  ]
+ },
+ {
+  "name": "SCREEN_SUPPLY_FLOW_L",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   12.9,
+   3.7335,
+   2.92
+  ],
+  "world_location_gltf": [
+   12.9,
+   2.92,
+   -3.7335
+  ],
+  "props": {
+   "type": "screen",
+   "booth_id": "SUPPLY",
+   "ui_slot": "logistics_l",
+   "width_m": 3.36,
+   "height_m": 0.46,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "role": "logistics flow ticker (실시간 물류 흐름)",
+   "improve": 1,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_SUPPLY_FLOW_L",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   11.22,
+   3.733,
+   2.69
+  ],
+  "world_bbox_max": [
+   14.58,
+   3.733,
+   3.15
+  ]
+ },
+ {
+  "name": "SCREEN_SUPPLY_FLOW_R",
+  "type": "MESH",
+  "parent": "BOOTH_SUPPLY_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   12.9,
+   -3.7335,
+   2.92
+  ],
+  "world_location_gltf": [
+   12.9,
+   2.92,
+   3.7335
+  ],
+  "props": {
+   "type": "screen",
+   "booth_id": "SUPPLY",
+   "ui_slot": "logistics_r",
+   "width_m": 3.36,
+   "height_m": 0.46,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "role": "logistics flow ticker (실시간 물류 흐름)",
+   "improve": 1,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_SUPPLY_FLOW_R",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   11.22,
+   -3.734,
+   2.69
+  ],
+  "world_bbox_max": [
+   14.58,
+   -3.734,
+   3.15
+  ]
+ },
+ {
+  "name": "SCREEN_TELEOP_FEED",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   15.5525,
+   -0.0,
+   2.35
+  ],
+  "world_location_gltf": [
+   15.5525,
+   2.35,
+   0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "screen",
+   "width_m": 3.2,
+   "height_m": 1.8,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "ui_slot": "teleop_feed",
+   "role": "원격조종 로봇 카메라 영상 (third-person feed)",
+   "clickable": false,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_TELEOP_FEED",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   15.553,
+   -1.6,
+   1.45
+  ],
+  "world_bbox_max": [
+   15.553,
+   1.6,
+   3.25
+  ]
+ },
+ {
+  "name": "SCREEN_TELEOP_STATUS_A",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   14.3,
+   3.7335,
+   1.9
+  ],
+  "world_location_gltf": [
+   14.3,
+   1.9,
+   -3.7335
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "screen",
+   "width_m": 0.9,
+   "height_m": 1.1,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "ui_slot": "teleop_status_a",
+   "role": "창고 나르미 상태",
+   "clickable": true,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_TELEOP_STATUS_A",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   13.85,
+   3.733,
+   1.35
+  ],
+  "world_bbox_max": [
+   14.75,
+   3.733,
+   2.45
+  ]
+ },
+ {
+  "name": "SCREEN_TELEOP_STATUS_B",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   14.3,
+   -3.7335,
+   1.9
+  ],
+  "world_location_gltf": [
+   14.3,
+   1.9,
+   3.7335
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "screen",
+   "width_m": 0.9,
+   "height_m": 1.1,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "ui_slot": "teleop_status_b",
+   "role": "본기지 나르미 상태",
+   "clickable": true,
+   "holo_display": true
+  },
+  "mesh": "SCREEN_TELEOP_STATUS_B",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   13.85,
+   -3.734,
+   1.35
+  ],
+  "world_bbox_max": [
+   14.75,
+   -3.734,
+   2.45
+  ]
+ },
+ {
+  "name": "SCREEN_WALL_CLOCK",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   8.75,
+   15.698,
+   5.8
+  ],
+  "world_location_gltf": [
+   8.75,
+   5.8,
+   -15.698
+  ],
+  "props": {
+   "extras6": 1,
+   "type": "screen",
+   "ui_slot": "wall_clock",
+   "width_m": 3.5,
+   "height_m": 1.3,
+   "clickable": false,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "role": "2040년 벽시계 (정문으로 들어오면 정면 오른쪽 위에 보임)",
+   "holo_display": true
+  },
+  "mesh": "SCREEN_WALL_CLOCK",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   7.0,
+   15.698,
+   5.15
+  ],
+  "world_bbox_max": [
+   10.5,
+   15.698,
+   6.45
+  ]
+ },
+ {
+  "name": "SCREEN_WELCOME",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   1.4831,
+   -15.8079,
+   1.24
+  ],
+  "world_location_gltf": [
+   1.4831,
+   1.24,
+   15.8079
+  ],
+  "props": {
+   "type": "screen",
+   "width_m": 0.52,
+   "height_m": 0.84,
+   "normal": "local -Y (Blender) / local +Z (glTF)",
+   "ui_slot": "welcome",
+   "role": "start guidance / controls",
+   "holo_display": true
+  },
+  "mesh": "SCREEN_WELCOME",
+  "tris": 2,
+  "materials": [
+   "M_Holo_Screen"
+  ],
+  "world_bbox_min": [
+   1.262,
+   -15.945,
+   0.82
+  ],
+  "world_bbox_max": [
+   1.704,
+   -15.671,
+   1.66
+  ]
+ },
+ {
+  "name": "TELEOP_FEED_BEZEL",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "booth_id": "TELEOP"
+  },
+  "mesh": "TELEOP_FEED_BEZEL",
+  "tris": 24,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   15.555,
+   -1.68,
+   1.37
+  ],
+  "world_bbox_max": [
+   15.87,
+   1.68,
+   3.33
+  ]
+ },
+ {
+  "name": "TELEOP_ROOT",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "booth_root",
+   "booth_id": "TELEOP",
+   "title_ko": "원격 로봇 작전실",
+   "accent": "CYAN",
+   "host_booth": "SUPPLY"
+  }
+ },
+ {
+  "name": "TELEOP_STATION",
+  "type": "MESH",
+  "parent": "TELEOP_ROOT",
+  "collection": "20_BOOTH_MODULES",
+  "world_location_blender": [
+   10.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "booth_id": "TELEOP"
+  },
+  "mesh": "TELEOP_STATION",
+  "tris": 6136,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Holo_Edge",
+   "M_Aluminum_Satin",
+   "M_Panel_WhiteGloss"
+  ],
+  "world_bbox_min": [
+   11.77,
+   -2.674,
+   0.0
+  ],
+  "world_bbox_max": [
+   13.98,
+   2.674,
+   3.3
+  ]
+ },
+ {
+  "name": "VESTIBULE_CEILING",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "ceiling": 1
+  },
+  "mesh": "VESTIBULE_CEILING",
+  "tris": 24,
+  "materials": [
+   "M_Ceiling_White",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -4.3,
+   -19.3,
+   4.18
+  ],
+  "world_bbox_max": [
+   4.3,
+   -14.3,
+   4.4
+  ]
+ },
+ {
+  "name": "VESTIBULE_DOOR_GLASS",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "note": "sealed entry doors, visual only"
+  },
+  "mesh": "VESTIBULE_DOOR_GLASS",
+  "tris": 24,
+  "materials": [
+   "M_Glass_Smoke"
+  ],
+  "world_bbox_min": [
+   -2.0,
+   -19.12,
+   0.0
+  ],
+  "world_bbox_max": [
+   2.0,
+   -19.08,
+   3.0
+  ]
+ },
+ {
+  "name": "VESTIBULE_WALLS",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "VESTIBULE_WALLS",
+  "tris": 344,
+  "materials": [
+   "M_Wall_OffWhite",
+   "M_Aluminum_Satin",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -4.3,
+   -19.3,
+   0.0
+  ],
+  "world_bbox_max": [
+   4.3,
+   -14.3,
+   4.2
+  ]
+ },
+ {
+  "name": "WALL_CLOCK_BEZEL",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "extras6": 1
+  },
+  "mesh": "WALL_CLOCK_BEZEL",
+  "tris": 24,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   6.86,
+   15.69,
+   5.0
+  ],
+  "world_bbox_max": [
+   10.64,
+   15.77,
+   6.57
+  ]
+ },
+ {
+  "name": "WALL_COVE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "WALL_COVE",
+  "tris": 880,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   -14.0,
+   4.465
+  ],
+  "world_bbox_max": [
+   16.0,
+   16.0,
+   4.62
+  ]
+ },
+ {
+  "name": "WALL_ENTRANCE_LINTEL",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "WALL_ENTRANCE_LINTEL",
+  "tris": 12,
+  "materials": [
+   "M_Wall_OffWhite"
+  ],
+  "world_bbox_min": [
+   -3.0,
+   -14.3,
+   4.0
+  ],
+  "world_bbox_max": [
+   3.0,
+   -14.0,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_EXHIBIT_NE",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   16.0,
+   8.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   16.0,
+   0.0,
+   -8.0
+  ],
+  "props": {
+   "module": "MOD_EXHIBIT_70x32",
+   "improve": 1,
+   "ui_slot": "work_progress",
+   "role": "업무 진행 현황판 (날짜별 업무 진행 예시, 움직이는 화면)"
+  },
+  "mesh": "MOD_EXHIBIT_70x32",
+  "tris": 48,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite",
+   "M_Aluminum_Satin",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   15.83,
+   4.35,
+   0.815
+  ],
+  "world_bbox_max": [
+   16.0,
+   11.65,
+   4.42
+  ]
+ },
+ {
+  "name": "WALL_EXHIBIT_NW",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -16.0,
+   8.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -16.0,
+   0.0,
+   -8.0
+  ],
+  "props": {
+   "module": "MOD_EXHIBIT_46x20",
+   "improve": 1,
+   "removable_for_slot": "ANCHOR_BOOTH_SLOT_FUTURE_NW"
+  },
+  "mesh": "MOD_EXHIBIT_46x20",
+  "tris": 48,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite",
+   "M_Aluminum_Satin",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   5.55,
+   0.915
+  ],
+  "world_bbox_max": [
+   -15.83,
+   10.45,
+   3.32
+  ]
+ },
+ {
+  "name": "WALL_EXHIBIT_S_E",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   7.5,
+   -14.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   7.5,
+   0.0,
+   14.0
+  ],
+  "props": {
+   "module": "MOD_EXHIBIT_19x11",
+   "improve": 1
+  },
+  "mesh": "MOD_EXHIBIT_19x11",
+  "tris": 48,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite",
+   "M_Aluminum_Satin",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   6.4,
+   -14.0,
+   1.065
+  ],
+  "world_bbox_max": [
+   8.6,
+   -13.83,
+   2.57
+  ]
+ },
+ {
+  "name": "WALL_EXHIBIT_S_W",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -7.5,
+   -14.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -7.5,
+   0.0,
+   14.0
+  ],
+  "props": {
+   "module": "MOD_EXHIBIT_19x11",
+   "improve": 1
+  },
+  "mesh": "MOD_EXHIBIT_19x11",
+  "tris": 48,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite",
+   "M_Aluminum_Satin",
+   "M_Emit_Panel"
+  ],
+  "world_bbox_min": [
+   -8.6,
+   -14.0,
+   1.065
+  ],
+  "world_bbox_max": [
+   -6.4,
+   -13.83,
+   2.57
+  ]
+ },
+ {
+  "name": "WALL_FIN_E_01",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   16.0,
+   -9.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   16.0,
+   0.0,
+   9.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   15.768,
+   -9.25,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.0,
+   -8.75,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_E_02",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   16.0,
+   -6.5,
+   0.0
+  ],
+  "world_location_gltf": [
+   16.0,
+   0.0,
+   6.5
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   15.768,
+   -6.75,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.0,
+   -6.25,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_N_01",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -10.0,
+   16.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -10.0,
+   0.0,
+   -16.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   -10.25,
+   15.768,
+   0.0
+  ],
+  "world_bbox_max": [
+   -9.75,
+   16.0,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_N_02",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -7.4,
+   16.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -7.4,
+   0.0,
+   -16.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   -7.65,
+   15.768,
+   0.0
+  ],
+  "world_bbox_max": [
+   -7.15,
+   16.0,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_N_03",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   7.4,
+   16.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   7.4,
+   0.0,
+   -16.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   7.15,
+   15.768,
+   0.0
+  ],
+  "world_bbox_max": [
+   7.65,
+   16.0,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_N_04",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   10.0,
+   16.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   10.0,
+   0.0,
+   -16.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   9.75,
+   15.768,
+   0.0
+  ],
+  "world_bbox_max": [
+   10.25,
+   16.0,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_S_01",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -9.0,
+   -14.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -9.0,
+   0.0,
+   14.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   -9.25,
+   -14.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   -8.75,
+   -13.768,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_S_02",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -6.0,
+   -14.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -6.0,
+   0.0,
+   14.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   -6.25,
+   -14.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   -5.75,
+   -13.768,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_S_03",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   6.0,
+   -14.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   6.0,
+   0.0,
+   14.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   5.75,
+   -14.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   6.25,
+   -13.768,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_S_04",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   9.0,
+   -14.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   9.0,
+   0.0,
+   14.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   8.75,
+   -14.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   9.25,
+   -13.768,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_W_01",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -16.0,
+   -9.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   -16.0,
+   0.0,
+   9.0
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   -9.25,
+   0.0
+  ],
+  "world_bbox_max": [
+   -15.768,
+   -8.75,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_FIN_W_02",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   -16.0,
+   -6.5,
+   0.0
+  ],
+  "world_location_gltf": [
+   -16.0,
+   0.0,
+   6.5
+  ],
+  "props": {
+   "module": "MOD_WALL_FIN"
+  },
+  "mesh": "MOD_WALL_FIN",
+  "tris": 24,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   -6.75,
+   0.0
+  ],
+  "world_bbox_max": [
+   -15.768,
+   -6.25,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_PERIMETER",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "WALL_PERIMETER",
+  "tris": 428,
+  "materials": [
+   "M_Wall_OffWhite"
+  ],
+  "world_bbox_min": [
+   -16.3,
+   -14.3,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.3,
+   16.3,
+   7.0
+  ]
+ },
+ {
+  "name": "WALL_SKIRTING",
+  "type": "MESH",
+  "parent": null,
+  "collection": "10_ARCHITECTURE",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {},
+  "mesh": "WALL_SKIRTING",
+  "tris": 428,
+  "materials": [
+   "M_Aluminum_Satin"
+  ],
+  "world_bbox_min": [
+   -16.0,
+   -14.0,
+   0.0
+  ],
+  "world_bbox_max": [
+   16.0,
+   16.0,
+   0.12
+  ]
+ },
+ {
+  "name": "WELCOME_TOTEM",
+  "type": "MESH",
+  "parent": null,
+  "collection": "30_PROPS",
+  "world_location_blender": [
+   1.55,
+   -15.7,
+   0.0
+  ],
+  "world_location_gltf": [
+   1.55,
+   0.0,
+   15.7
+  ],
+  "props": {
+   "type": "start_guide"
+  },
+  "mesh": "WELCOME_TOTEM",
+  "tris": 144,
+  "materials": [
+   "M_Panel_WhiteGloss",
+   "M_Trim_Graphite",
+   "M_Emit_Cyan"
+  ],
+  "world_bbox_min": [
+   1.227,
+   -15.954,
+   0.0
+  ],
+  "world_bbox_max": [
+   1.873,
+   -15.458,
+   1.75
+  ]
+ }
+]
