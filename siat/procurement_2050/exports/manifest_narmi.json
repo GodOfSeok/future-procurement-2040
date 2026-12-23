@@ -1,0 +1,562 @@
+[
+ {
+  "name": "ANCHOR_INTERACT_NARMI",
+  "type": "EMPTY",
+  "parent": "NARMI_ROOT",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   1.0857,
+   1.4857
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.4857,
+   -1.0857
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "interact",
+   "target": "NARMI",
+   "max_distance_m": 2.2
+  }
+ },
+ {
+  "name": "CAM3P_ANCHOR",
+  "type": "EMPTY",
+  "parent": "NARMI_ROOT",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   -4.1143,
+   3.0857
+  ],
+  "world_location_gltf": [
+   0.0,
+   3.0857,
+   4.1143
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "camera_rig",
+   "mode": "third_person",
+   "look_at": "CAM3P_TARGET",
+   "fov_deg": 70,
+   "follow_lag_s": 0.15,
+   "collision": "spring_arm",
+   "min_distance_m": 1.2,
+   "note": "camera -Z looks at the robot. Use a spring arm: raycast CAM3P_TARGET->anchor and pull the camera in when walls/racks block it (the warehouse dock is 2.4 m from a wall)."
+  }
+ },
+ {
+  "name": "CAM3P_TARGET",
+  "type": "EMPTY",
+  "parent": "NARMI_ROOT",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   1.6
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.6,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "camera_target"
+  }
+ },
+ {
+  "name": "CAMFP_VISOR",
+  "type": "EMPTY",
+  "parent": "NARMI_ROOT",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.8229,
+   1.52
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.52,
+   -0.8229
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "camera_rig",
+   "mode": "first_person_robot",
+   "fov_deg": 80
+  }
+ },
+ {
+  "name": "COL_NARMI_BODY",
+  "type": "MESH",
+  "parent": "NARMI_ROOT",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "collider": "capsule",
+   "kind": "dynamic",
+   "radius_m": 0.629,
+   "height_m": 2.4
+  },
+  "mesh": "COL_NARMI_BODY",
+  "tris": 60,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -0.629,
+   -0.629,
+   0.0
+  ],
+  "world_bbox_max": [
+   0.629,
+   0.629,
+   2.4
+  ]
+ },
+ {
+  "name": "NARMI_BASE",
+  "type": "MESH",
+  "parent": "NARMI_ROOT",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1
+  },
+  "mesh": "NARMI_BASE",
+  "tris": 1460,
+  "materials": [
+   "M_Trim_Graphite",
+   "M_Holo_Edge",
+   "M_Char_Orange"
+  ],
+  "world_bbox_min": [
+   -0.271,
+   -0.271,
+   0.0
+  ],
+  "world_bbox_max": [
+   0.271,
+   0.271,
+   0.194
+  ]
+ },
+ {
+  "name": "NARMI_BODY",
+  "type": "MESH",
+  "parent": "NARMI_BASE",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.1371
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.1371,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "joint": "waist",
+   "axes": "Z"
+  },
+  "mesh": "NARMI_BODY",
+  "tris": 3088,
+  "materials": [
+   "M_Char_White",
+   "M_Char_Grey",
+   "M_Char_Red",
+   "M_Holo_Edge"
+  ],
+  "world_bbox_min": [
+   -0.528,
+   -0.437,
+   0.103
+  ],
+  "world_bbox_max": [
+   0.343,
+   0.309,
+   0.971
+  ]
+ },
+ {
+  "name": "NARMI_CARRY_SOCKET",
+  "type": "EMPTY",
+  "parent": "NARMI_BODY",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.8457,
+   1.0971
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.0971,
+   -0.8457
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "carry_socket",
+   "note": "parent picked-up WH_QUEST_BOX_* here"
+  }
+ },
+ {
+  "name": "NARMI_EYE_HAPPY_L",
+  "type": "MESH",
+  "parent": "NARMI_HEAD",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   -0.2956,
+   0.6411,
+   1.3269
+  ],
+  "world_location_gltf": [
+   -0.2956,
+   1.3269,
+   -0.6411
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "face_expression",
+   "expression": "happy",
+   "side": "L",
+   "default_visible": false,
+   "note": "hidden at start; shown instead of NARMI_EYE_* while talking"
+  },
+  "mesh": "NARMI_EYE_HAPPY_L",
+  "tris": 260,
+  "materials": [
+   "M_Char_Black"
+  ],
+  "world_bbox_min": [
+   -0.386,
+   0.601,
+   1.308
+  ],
+  "world_bbox_max": [
+   -0.207,
+   0.682,
+   1.387
+  ]
+ },
+ {
+  "name": "NARMI_EYE_HAPPY_R",
+  "type": "MESH",
+  "parent": "NARMI_HEAD",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.2956,
+   0.6411,
+   1.3269
+  ],
+  "world_location_gltf": [
+   0.2956,
+   1.3269,
+   -0.6411
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "face_expression",
+   "expression": "happy",
+   "side": "R",
+   "default_visible": false,
+   "note": "hidden at start; shown instead of NARMI_EYE_* while talking"
+  },
+  "mesh": "NARMI_EYE_HAPPY_R",
+  "tris": 260,
+  "materials": [
+   "M_Char_Black"
+  ],
+  "world_bbox_min": [
+   0.207,
+   0.601,
+   1.308
+  ],
+  "world_bbox_max": [
+   0.386,
+   0.682,
+   1.387
+  ]
+ },
+ {
+  "name": "NARMI_EYE_L",
+  "type": "MESH",
+  "parent": "NARMI_HEAD",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   -0.2956,
+   0.6411,
+   1.3269
+  ],
+  "world_location_gltf": [
+   -0.2956,
+   1.3269,
+   -0.6411
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "eye",
+   "side": "L",
+   "blink": "scale local Y (glTF up) about the pivot"
+  },
+  "mesh": "NARMI_EYE_L",
+  "tris": 400,
+  "materials": [
+   "M_Char_Black",
+   "M_Char_White"
+  ],
+  "world_bbox_min": [
+   -0.369,
+   0.6,
+   1.247
+  ],
+  "world_bbox_max": [
+   -0.223,
+   0.684,
+   1.407
+  ]
+ },
+ {
+  "name": "NARMI_EYE_R",
+  "type": "MESH",
+  "parent": "NARMI_HEAD",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.2956,
+   0.6411,
+   1.3269
+  ],
+  "world_location_gltf": [
+   0.2956,
+   1.3269,
+   -0.6411
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "eye",
+   "side": "R",
+   "blink": "scale local Y (glTF up) about the pivot"
+  },
+  "mesh": "NARMI_EYE_R",
+  "tris": 400,
+  "materials": [
+   "M_Char_Black",
+   "M_Char_White"
+  ],
+  "world_bbox_min": [
+   0.223,
+   0.601,
+   1.247
+  ],
+  "world_bbox_max": [
+   0.369,
+   0.682,
+   1.407
+  ]
+ },
+ {
+  "name": "NARMI_HEAD",
+  "type": "MESH",
+  "parent": "NARMI_BODY",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.9143
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.9143,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "joint": "neck",
+   "axes": "Z,X"
+  },
+  "mesh": "NARMI_HEAD",
+  "tris": 7008,
+  "materials": [
+   "M_Char_White",
+   "M_Char_Black",
+   "M_Char_Orange"
+  ],
+  "world_bbox_min": [
+   -0.885,
+   -0.709,
+   0.846
+  ],
+  "world_bbox_max": [
+   0.8,
+   0.758,
+   2.388
+  ]
+ },
+ {
+  "name": "NARMI_ROOT",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "physical_ai",
+   "character": "나르미 (Narmi)",
+   "unit": "BASE",
+   "height_m": 2.4,
+   "role": "조달 안내 + 물류 로봇 (원격조종 가능)",
+   "max_speed_mps": 1.2,
+   "turn_rate_dps": 90,
+   "teleop": true,
+   "teleop_view": "third_person (CAM3P_ANCHOR -> CAM3P_TARGET)",
+   "joints": "NARMI_BODY:yaw Z | NARMI_HEAD:yaw Z, pitch X (-20..20) | NARMI_WING_L/R:pitch X, roll Y (-60..90) | NARMI_EYE_L/R:blink scale Y",
+   "reference": "조달청 2025 상징물 가이드 나르미 - goggles=HUD visor, scarf, crest"
+  }
+ },
+ {
+  "name": "NARMI_VISOR",
+  "type": "MESH",
+  "parent": "NARMI_HEAD",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.9143
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.9143,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "hud_visor",
+   "note": "smart goggles -> holographic HUD visor (alpha 0.78)"
+  },
+  "mesh": "NARMI_VISOR",
+  "tris": 3600,
+  "materials": [
+   "M_Narmi_Visor",
+   "M_Char_White"
+  ],
+  "world_bbox_min": [
+   -0.632,
+   0.332,
+   1.121
+  ],
+  "world_bbox_max": [
+   0.632,
+   0.736,
+   1.682
+  ]
+ },
+ {
+  "name": "NARMI_WING_L",
+  "type": "MESH",
+  "parent": "NARMI_BODY",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   -0.3086,
+   0.0,
+   0.7543
+  ],
+  "world_location_gltf": [
+   -0.3086,
+   0.7543,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "joint": "shoulder",
+   "axes": "X,Y",
+   "module": "MOD_NARMI_WING"
+  },
+  "mesh": "MOD_NARMI_WING",
+  "tris": 1680,
+  "materials": [
+   "M_Char_White",
+   "M_Char_Grey"
+  ],
+  "world_bbox_min": [
+   -0.789,
+   -0.08,
+   0.242
+  ],
+  "world_bbox_max": [
+   -0.238,
+   0.08,
+   0.822
+  ]
+ },
+ {
+  "name": "NARMI_WING_R",
+  "type": "MESH",
+  "parent": "NARMI_BODY",
+  "collection": "60_PHYSICAL_AI",
+  "world_location_blender": [
+   0.3086,
+   0.0,
+   0.7543
+  ],
+  "world_location_gltf": [
+   0.3086,
+   0.7543,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "joint": "shoulder",
+   "axes": "X,Y",
+   "module": "MOD_NARMI_WING"
+  },
+  "mesh": "MOD_NARMI_WING",
+  "tris": 1680,
+  "materials": [
+   "M_Char_White",
+   "M_Char_Grey"
+  ],
+  "world_bbox_min": [
+   0.238,
+   -0.08,
+   0.242
+  ],
+  "world_bbox_max": [
+   0.789,
+   0.08,
+   0.825
+  ]
+ }
+]

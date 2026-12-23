@@ -1,0 +1,52 @@
+{
+  "file": "city_landmarks.glb",
+  "bytes": 428312,
+  "objects": [
+    {
+      "name": "YI_SUNSIN_STATUE",
+      "type": "MESH",
+      "parent": null,
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "props": {
+        "type": "landmark",
+        "note": "이순신 장군상 (광화문광장, 2040 홀로 링)",
+        "front": "+Y blender / -Z glTF"
+      }
+    },
+    {
+      "name": "TURTLE_SHIP",
+      "type": "MESH",
+      "parent": null,
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "props": {
+        "type": "landmark",
+        "note": "거북선 조형물",
+        "front": "+Y blender / -Z glTF"
+      }
+    },
+    {
+      "name": "GWANGHWAMUN_GATE",
+      "type": "MESH",
+      "parent": null,
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "props": {
+        "type": "landmark",
+        "note": "광화문",
+        "front": "+Y blender / -Z glTF"
+      }
+    }
+  ],
+  "triangles": 9928
+}

@@ -1,0 +1,62 @@
+{
+  "file": "repair_arm_2050.glb",
+  "triangles": 2804,
+  "reach_m": 1.1400000000000001,
+  "objects": [
+    {
+      "name": "REPAIR_ARM_2050",
+      "type": "repair_arm",
+      "joint": null
+    },
+    {
+      "name": "ARM_BASE",
+      "type": null,
+      "joint": null
+    },
+    {
+      "name": "ARM_YAW",
+      "type": null,
+      "joint": "yaw"
+    },
+    {
+      "name": "ARM_SHOULDER",
+      "type": null,
+      "joint": "shoulder"
+    },
+    {
+      "name": "ARM_ELBOW",
+      "type": null,
+      "joint": "elbow"
+    },
+    {
+      "name": "ARM_FORE",
+      "type": null,
+      "joint": null
+    },
+    {
+      "name": "ARM_WRIST",
+      "type": null,
+      "joint": "wrist"
+    },
+    {
+      "name": "ARM_TORCH",
+      "type": null,
+      "joint": null
+    },
+    {
+      "name": "ARM_TORCH_TIP",
+      "type": "torch_tip",
+      "joint": null
+    },
+    {
+      "name": "ARM_UPPER",
+      "type": null,
+      "joint": null
+    },
+    {
+      "name": "ARM_YAW_HOUSING",
+      "type": null,
+      "joint": null
+    }
+  ]
+}

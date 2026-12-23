@@ -1,0 +1,41 @@
+{
+  "file": "remote_kit_2050.glb",
+  "triangles": 5744,
+  "objects": [
+    {
+      "name": "REMOTE_KIT_2050",
+      "type": "vr_gear",
+      "hand": null
+    },
+    {
+      "name": "KIT_CHARGING_TRAY",
+      "type": "vr_cradle",
+      "hand": null
+    },
+    {
+      "name": "KIT_GLOVE_L",
+      "type": "vr_glove",
+      "hand": "L"
+    },
+    {
+      "name": "KIT_GLOVE_R",
+      "type": "vr_glove",
+      "hand": "R"
+    },
+    {
+      "name": "KIT_TRANSPARENT_VISOR",
+      "type": "vr_headset",
+      "hand": null
+    },
+    {
+      "name": "KIT_CURVED_LENS",
+      "type": null,
+      "hand": null
+    },
+    {
+      "name": "KIT_VISOR_FRAME",
+      "type": null,
+      "hand": null
+    }
+  ]
+}

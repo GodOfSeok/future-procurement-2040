@@ -1,0 +1,12 @@
+.mars-prompt { position: fixed; bottom: 24%; left: 50%; transform: translateX(-50%); z-index: 80; padding: 12px 18px; border: 1px solid #ffcf83; background: #102531ed; color: #ffe0ab; border-radius: 8px; text-align: center; max-width: 90vw; font: 16px sans-serif; pointer-events: none; }
+.mars-trip { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; padding: 20px; background: #080e16ed; overflow: auto; }
+.mars-trip[hidden], .mars-prompt[hidden] { display: none; }
+.mars-card { width: min(680px, 100%); background: #19212a; color: #fff0df; border: 1px solid #be744f; border-radius: 14px; overflow: hidden; box-shadow: 0 18px 70px #0008; }
+.mars-card img { display: block; width: 100%; max-height: 40vh; object-fit: cover; transition: opacity .4s; }
+.mars-copy { padding: clamp(18px, 4vw, 30px); }
+.mars-tag { color: #efad7c; letter-spacing: .12em; font: 12px sans-serif; }
+.mars-copy h1 { margin: 12px 0; font-size: clamp(22px, 5vw, 32px); }
+.mars-description { line-height: 1.7; }
+.mars-copy button { min-height: 46px; padding: 10px 20px; margin-top: 10px; background: #f2b580; color: #241912; border: 0; border-radius: 6px; font: inherit; cursor: pointer; }
+.mars-copy button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.in-transit img { opacity: .15; }

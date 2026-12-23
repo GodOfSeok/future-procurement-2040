@@ -1,0 +1,314 @@
+[
+ {
+  "name": "COL_DARI_BODY",
+  "type": "MESH",
+  "parent": "DARI_ROOT",
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "collider": "capsule",
+   "kind": "player",
+   "radius_m": 0.35,
+   "height_m": 1.8,
+   "note": "gameplay capsule stays r 0.35 / h 1.8"
+  },
+  "mesh": "COL_DARI_BODY",
+  "tris": 60,
+  "materials": [
+   "M_WB_Dark"
+  ],
+  "world_bbox_min": [
+   -0.45,
+   -0.45,
+   0.0
+  ],
+  "world_bbox_max": [
+   0.45,
+   0.45,
+   1.95
+  ]
+ },
+ {
+  "name": "DARI_ARM_L",
+  "type": "MESH",
+  "parent": "DARI_BODY",
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   -0.33,
+   0.02,
+   0.7
+  ],
+  "world_location_gltf": [
+   -0.33,
+   0.7,
+   -0.02
+  ],
+  "props": {
+   "narmi": 1,
+   "joint": "shoulder",
+   "axes": "X",
+   "module": "MOD_DARI_ARM"
+  },
+  "mesh": "MOD_DARI_ARM",
+  "tris": 320,
+  "materials": [
+   "M_Dari_Orange"
+  ],
+  "world_bbox_min": [
+   -0.501,
+   -0.07,
+   0.301
+  ],
+  "world_bbox_max": [
+   -0.283,
+   0.11,
+   0.719
+  ]
+ },
+ {
+  "name": "DARI_ARM_R",
+  "type": "MESH",
+  "parent": "DARI_BODY",
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   0.33,
+   0.02,
+   0.7
+  ],
+  "world_location_gltf": [
+   0.33,
+   0.7,
+   -0.02
+  ],
+  "props": {
+   "narmi": 1,
+   "joint": "shoulder",
+   "axes": "X",
+   "module": "MOD_DARI_ARM"
+  },
+  "mesh": "MOD_DARI_ARM",
+  "tris": 320,
+  "materials": [
+   "M_Dari_Orange"
+  ],
+  "world_bbox_min": [
+   0.283,
+   -0.07,
+   0.3
+  ],
+  "world_bbox_max": [
+   0.5,
+   0.11,
+   0.719
+  ]
+ },
+ {
+  "name": "DARI_BAG",
+  "type": "MESH",
+  "parent": "DARI_BODY",
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "note": "비축가방 (stockpile backpack) - inventory UI hook"
+  },
+  "mesh": "DARI_BAG",
+  "tris": 44,
+  "materials": [
+   "M_Dari_Bag",
+   "M_Dari_Cream"
+  ],
+  "world_bbox_min": [
+   -0.27,
+   -0.565,
+   0.3
+  ],
+  "world_bbox_max": [
+   0.27,
+   -0.28,
+   0.82
+  ]
+ },
+ {
+  "name": "DARI_BODY",
+  "type": "MESH",
+  "parent": "DARI_ROOT",
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1
+  },
+  "mesh": "DARI_BODY",
+  "tris": 3440,
+  "materials": [
+   "M_Dari_Orange",
+   "M_Dari_Cream",
+   "M_Dari_Bag"
+  ],
+  "world_bbox_min": [
+   -0.4,
+   -0.35,
+   -0.02
+  ],
+  "world_bbox_max": [
+   0.4,
+   0.35,
+   0.87
+  ]
+ },
+ {
+  "name": "DARI_FP_CAMERA",
+  "type": "EMPTY",
+  "parent": "DARI_ROOT",
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   0.0,
+   0.3,
+   1.65
+  ],
+  "world_location_gltf": [
+   0.0,
+   1.65,
+   -0.3
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "camera_rig",
+   "mode": "first_person_player",
+   "note": "player camera; avatar head is hidden in first person"
+  }
+ },
+ {
+  "name": "DARI_HEAD",
+  "type": "MESH",
+  "parent": "DARI_BODY",
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.8
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.8,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "joint": "neck",
+   "axes": "Z,X"
+  },
+  "mesh": "DARI_HEAD",
+  "tris": 5224,
+  "materials": [
+   "M_Dari_Orange",
+   "M_Dari_Cream",
+   "M_Dari_Stripe",
+   "M_Char_Black",
+   "M_Char_White",
+   "M_Dari_Nose"
+  ],
+  "world_bbox_min": [
+   -0.71,
+   -0.6,
+   0.71
+  ],
+  "world_bbox_max": [
+   0.71,
+   0.6,
+   1.89
+  ]
+ },
+ {
+  "name": "DARI_ROOT",
+  "type": "EMPTY",
+  "parent": null,
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "world_location_gltf": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "props": {
+   "narmi": 1,
+   "type": "player_avatar",
+   "character": "달이 (Dari)",
+   "height_m": 1.95,
+   "role": "주인공 (1인칭 플레이어). 비축가방에 물자를 챙기는 조달 파트너",
+   "first_person_camera": "DARI_FP_CAMERA",
+   "eye_height_m": 1.65,
+   "joints": "DARI_HEAD:yaw Z, pitch X | DARI_ARM_L/R:pitch X | DARI_TAIL:roll Y, pitch X",
+   "reference": "조달청 2025 상징물 가이드 달이"
+  }
+ },
+ {
+  "name": "DARI_TAIL",
+  "type": "MESH",
+  "parent": "DARI_BODY",
+  "collection": "70_CHARACTERS",
+  "world_location_blender": [
+   -0.18,
+   -0.32,
+   0.25
+  ],
+  "world_location_gltf": [
+   -0.18,
+   0.25,
+   0.32
+  ],
+  "props": {
+   "narmi": 1,
+   "joint": "tail_base",
+   "axes": "X,Y"
+  },
+  "mesh": "DARI_TAIL",
+  "tris": 1520,
+  "materials": [
+   "M_Dari_Orange",
+   "M_Dari_Cream"
+  ],
+  "world_bbox_min": [
+   -0.551,
+   -0.699,
+   0.165
+  ],
+  "world_bbox_max": [
+   -0.068,
+   -0.216,
+   1.173
+  ]
+ }
+]

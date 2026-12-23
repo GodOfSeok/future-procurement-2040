@@ -1,0 +1,105 @@
+/* 미니게임(실험실과 인게임 공용) */
+.mg-stage { --cyan: #3fe6ff; --amber: #ffb547; --green: #4dffa6; --ink: #e8f7ff; --muted: #8fb3c4; --card: #0a1d2b; --card2: #0d2536; --line: rgba(63, 230, 255, 0.22); }
+/* 인게임 임무 창 안에서는 창 높이에 맞춰 줄인다 */
+.mg-ingame .mg-stage { width: min(100%, calc((100vh - 250px) * 1.6)); margin: 0 auto; }
+.mg-stage { position: relative; width: 100%; aspect-ratio: 8 / 5; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #02070b; container-type: inline-size; user-select: none; -webkit-user-select: none; touch-action: none; }
+.mg-canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.mg-hud { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 0.5cqw 1.6cqw; background: rgba(2, 7, 11, 0.72); color: #cfeeff; font-size: 1.9cqw; font-weight: 700; pointer-events: none; }
+.mg-hud:empty { display: none; }
+.mg-card { position: absolute; inset: 0; z-index: 5; display: grid; align-content: center; gap: 1.2cqw; padding: 3cqw 6cqw; background: rgba(3, 12, 20, 0.93); overflow-y: auto; font-size: 2.1cqw; line-height: 1.55; }
+.mg-card.judge, .mg-card.result { background: rgba(3, 12, 20, 0.88); }
+.mg-card h2 { margin: 0; font-size: 3.8cqw; color: var(--ink); }
+.mg-card p { margin: 0; }
+.mg-kick { color: var(--cyan); font-weight: 800; }
+.mg-goal b, .mg-card p > b { color: var(--amber); margin-right: 0.6cqw; }
+.mg-say { padding: 1.2cqw 1.6cqw; background: rgba(63, 230, 255, 0.1); border-left: 0.5cqw solid var(--cyan); border-radius: 0.8cqw; }
+.mg-learn { color: var(--green); }
+.mg-total { font-size: 5cqw !important; } .mg-total em { color: var(--green); font-style: normal; }
+.mg-break { color: var(--muted); }
+.mg-btn { justify-self: start; padding: 1.2cqw 3cqw; border: 0.25cqw solid var(--cyan); border-radius: 1cqw; background: rgba(63, 230, 255, 0.2); color: var(--ink); font: inherit; font-weight: 800; font-size: 2.4cqw; cursor: pointer; }
+.mg-btn:hover { background: rgba(63, 230, 255, 0.35); }
+.mg-btn.ghost { background: transparent; border-color: var(--line); font-weight: 600; margin-left: 1cqw; }
+.mg-opts { display: grid; gap: 1cqw; }
+.mg-opt { text-align: left; padding: 1.4cqw 2cqw; border: 0.25cqw solid var(--line); border-radius: 1cqw; background: var(--card); color: var(--ink); font: inherit; font-size: 2.2cqw; cursor: pointer; }
+.mg-opt:hover { border-color: var(--cyan); background: var(--card2); }
+
+/* 입찰 눈치싸움(DOM 화면) */
+.dl { position: absolute; inset: 0; display: grid; grid-template-rows: auto auto 1fr auto; gap: 1.2cqw; padding: 2.4cqw 4cqw 3.4cqw; background: linear-gradient(#0d2236, #08121c); font-size: 2.2cqw; }
+.dl-top { display: flex; justify-content: space-between; align-items: baseline; }
+.dl-top b { font-size: 3cqw; } .dl-top span { color: var(--muted); } .dl-top em { color: var(--amber); font-style: normal; font-weight: 800; }
+.dl-score { display: grid; grid-template-columns: 1fr 1fr; gap: 2cqw; }
+.dl-score div { background: var(--card); border: 1px solid var(--line); border-radius: 1cqw; padding: 0.8cqw 2cqw; display: flex; justify-content: space-between; }
+.dl-score b { font-size: 2.8cqw; color: var(--green); }
+.dl-board { display: grid; place-items: center; }
+.dl-pick { display: grid; gap: 1cqw; width: 70%; text-align: center; }
+.dl-pick p { margin: 0; color: var(--muted); }
+.dl-val { font-size: 9cqw; font-weight: 900; color: var(--cyan); line-height: 1; }
+.dl-val.dump { color: #ff6b6b; }
+.dl-pick input[type=range] { width: 100%; accent-color: var(--cyan); }
+.dl-scale { display: flex; justify-content: space-between; color: var(--muted); font-size: 1.8cqw; }
+.dl-floor { color: var(--amber); }
+.dl-pick .mg-btn { justify-self: center; }
+.dl-res { display: grid; gap: 1.2cqw; text-align: center; justify-items: center; }
+.dl-bids { display: grid; grid-template-columns: 1fr auto 1fr; gap: 3cqw; align-items: center; width: 80%; }
+.dl-bids > div:not(.vs) { background: var(--card); border: 1px solid var(--line); border-radius: 1.2cqw; padding: 1.4cqw; display: grid; gap: 0.4cqw; }
+.dl-bids b { font-size: 6cqw; color: var(--cyan); } .dl-bids .out b { color: #ff6b6b; text-decoration: line-through; } .dl-bids i { color: #ff8a8a; font-size: 1.8cqw; font-style: normal; }
+.dl-bids .vs { font-weight: 900; color: var(--muted); }
+.dl-verdict { margin: 0; font-size: 3.2cqw; font-weight: 800; } .dl-verdict.me { color: var(--green); } .dl-verdict.ai { color: #ff8a8a; }
+.dl-hist { display: flex; flex-wrap: wrap; gap: 0.8cqw; font-size: 1.6cqw; }
+.dl-hist span { padding: 0.2cqw 1cqw; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.dl-hist .me { color: var(--green); border-color: rgba(77, 255, 166, 0.4); } .dl-hist .ai { color: #ff8a8a; border-color: rgba(255, 107, 107, 0.4); }
+
+/* 컨베이어 버튼 */
+.cv-btns { position: absolute; left: 0; right: 0; bottom: 3.6cqw; z-index: 4; display: flex; justify-content: center; gap: 4cqw; }
+.cv-btns button { padding: 1.4cqw 5cqw; border: 0; border-radius: 1.2cqw; font: inherit; font-size: 3cqw; font-weight: 900; color: #fff; cursor: pointer; }
+.cv-rej { background: #d6453d; } .cv-ok { background: #2fae68; }
+.cv-btns button:active { transform: translateY(2px); }
+
+
+
+.mg-end { position: absolute; right: 1.6cqw; bottom: 4.4cqw; z-index: 4; font-size: 1.8cqw; padding: 0.8cqw 2cqw; background: rgba(255, 255, 255, 0.85); color: #6a3a10; border-color: #d4a257; }
+
+/* 가독성: 인게임 임무 창의 글자색이 카드 안으로 새어 들어와 어두운 배경에서 안 보이는 문제를 막고, 글씨를 굵게 한다 */
+.mg-stage .mg-card, .mg-stage .mg-card p, .mg-stage .mg-card h2, .mg-stage .mg-card b, .mg-stage .mg-card em, .mg-stage .mg-card span { color: #e8f7ff; font-weight: 700; }
+.mg-stage .mg-card .mg-kick { color: #3fe6ff; }
+.mg-stage .mg-card .mg-goal b, .mg-stage .mg-card p > b { color: #ffd166; }
+.mg-stage .mg-card .mg-learn, .mg-stage .mg-card .mg-learn b { color: #7dffb8; }
+.mg-stage .mg-card .mg-break { color: #b9d3e0; }
+.mg-stage .mg-card .mg-total em { color: #4dffa6; }
+.mg-stage .mg-card .mg-btn, .mg-stage .mg-card .mg-opt { color: #e8f7ff; }
+.mg-stage .mg-card.judge, .mg-stage .mg-card.result, .mg-stage .mg-card.intro { background: rgba(3, 12, 20, 0.985); }
+.mg-stage .mg-opt { font-weight: 800; }
+.mg-stage .mg-hud { font-weight: 800; color: #fff; }
+
+/* 업무 안내(여러 쪽으로 나눠 보여 주는 안내 카드) */
+.arcade-intro, .arcade-intro p, .arcade-intro b, .arcade-intro li { font-weight: 800; }
+.arcade-intro { display: grid; gap: 12px; font-size: 19px; line-height: 1.7; }
+.arcade-intro .ai-page { color: #7a8794; font-size: 14px; font-weight: 800; }
+.arcade-intro .ai-big { font-size: 21px; padding: 16px 18px; border-radius: 12px; background: #fff; border: 3px solid #1d2b3a; color: #1d2b3a; }
+.arcade-intro .ai-box { padding: 14px 18px; border-left: 6px solid #0d8ea8; background: #eaf7fb; color: #1d2b3a; }
+.arcade-intro .ai-box.warm { border-left-color: #e0792b; background: #fff0dc; }
+.arcade-intro .ai-box h4 { margin: 0 0 4px; font-size: 16px; color: #0d6e86; }
+.arcade-intro .ai-box.warm h4 { color: #b85a14; }
+.arcade-intro .steps { margin: 0; padding-left: 22px; color: #1d2b3a; }
+
+.mg-nav { display: flex; gap: 1cqw; margin-top: 1cqw; }
+.mg-nav .mg-btn { margin-left: 0; }
+.arcade-intro .steps, .arcade-intro ol.steps li, .arcade-intro .ai-page { font-size: 17px; font-weight: 800; }
+.arcade-intro .ai-box { font-size: 20px; line-height: 1.7; }
+
+.mg-stage .mg-overlay { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+
+/* 시연 영상(업무 안내 3쪽) */
+.ai-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.ai-texts { display: grid; gap: 12px; }
+@media (max-width: 900px) { .ai-grid { grid-template-columns: minmax(0, 1fr); } }
+.demo-box { border: 4px solid #1d2b3a; background: #0b1730; box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.35); }
+.demo-box canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.demo-cap { display: grid; gap: 4px; padding: 8px 12px; background: #10203f; color: #9fb4d6; font-size: 15px; font-weight: 800; line-height: 1.5; }
+.demo-cap span { opacity: 0.55; }
+.demo-cap span.on { opacity: 1; color: #ffe27a; }
+.mg-demo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2cqw; align-items: start; }
+.mg-demo .demo-box { border-color: #3fe6ff; }
+
+.arcade-intro .ai-done { padding: 12px 16px; border: 3px solid #2f9a5a; border-radius: 10px; background: #e6f8ee; color: #14663a; font-size: 20px; font-weight: 900; line-height: 1.5; }
+.arcade-intro .ai-done small { font-size: 15px; font-weight: 800; color: #3b6a4d; }
